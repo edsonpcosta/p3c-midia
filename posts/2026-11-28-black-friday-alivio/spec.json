@@ -1,0 +1,13 @@
+{
+  "quadro": "Leitura P3C",
+  "slides": [
+    {"tipo": "capa", "titulo": "A compra que *alivia* hoje e pesa em janeiro"},
+    {"tipo": "dado", "numero": "2 em 3", "legenda": "brasileiros mais propensos a comprar na Black Friday preferem **parcelar**.", "fonte": "Serasa Experian, Raio-X da Black Friday, 29/10/2026"},
+    {"tipo": "texto", "paragrafos": ["Por trás do carrinho cheio existe um padrão conhecido. Muita gente compra para aliviar uma semana pesada ou premiar um esforço.", "A Leitura P3C de hoje olha esse gesto em três camadas."]},
+    {"tipo": "camada", "camada": "Origem", "titulo": "Onde aprendemos a nos acalmar", "paragrafos": ["Na infância, a criança aprende como o desconforto passa. Às vezes passa com colo e conversa. Às vezes passa com um objeto, um doce, uma tela.", "Quando o segundo caminho se repete, fica uma ligação: receber algo acalma."]},
+    {"tipo": "camada", "camada": "Formato", "titulo": "Quando o alívio vira regra", "paragrafos": ["Na adolescência e na juventude, essa ligação se fixa. Comprar passa a marcar conquista, pertencimento ou o prêmio por ter aguentado.", "Com o tempo, a pessoa nem percebe que decidiu. A mão vai sozinha."]},
+    {"tipo": "camada", "camada": "Excesso", "titulo": "A parcela que chega depois", "paragrafos": ["Na vida adulta, o padrão transborda. O cartão divide em doze vezes e o alívio dura até a fatura.", "Depois vem a culpa, e com ela a vontade de se aliviar de novo."]},
+    {"tipo": "texto", "paragrafos": ["Antes de fechar o carrinho, cabe uma pergunta simples: **o que eu estou tentando sentir agora?**", "Às vezes a resposta é cansaço, e cansaço pede descanso. Perceber isso já muda a compra."]},
+    {"tipo": "fecho", "aforismo": "O que a gente compra para se acalmar também conta a nossa *história*.", "cta": "Agende sua primeira conversa"}
+  ]
+}
