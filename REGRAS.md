@@ -36,9 +36,14 @@ Nunca usar: "cura", promessa de resultado, "você é…" como rótulo, "psicólo
 ## 4. Direitos autorais
 
 - Proibido: print ou foto da matéria, foto da reportagem ou logo do veículo.
-- O slide "recorte" traz a manchete reescrita com palavras próprias, ou uma citação de no máximo uma linha (menos de 15 palavras) entre aspas, mais veículo e data.
+- O slide "recorte" é um recorte de jornal RECRIADO (papel, borda rasgada, serifa, coluna): manchete reescrita com palavras próprias, ou uma citação de no máximo uma linha (menos de 15 palavras) entre aspas, mais veículo e data como crédito.
 - O link da matéria vai na legenda.
-- Imagens: só elementos gráficos próprios da marca.
+- Imagens (aprovado pelo Edson em 30/11/2026):
+  - elementos gráficos próprios da marca (ícones, formas, ilustrações);
+  - fotos da Unsplash com licença livre (nunca Unsplash+), buscadas pelo conector da Unsplash e registradas com o download;
+  - fotos enviadas pelo Edson (storytelling e vitrine).
+- Fotos da Unsplash: nada de rosto em sofrimento, crise, choro, hospital, remédio ou violência; preferir objetos, mãos, cenas e ambientes; nenhuma pessoa identificável como se fosse paciente.
+- Crédito na legenda: "Foto: Nome do autor / Unsplash". Registrar autor e link em fontes.md.
 
 ## 5. Voz e texto
 

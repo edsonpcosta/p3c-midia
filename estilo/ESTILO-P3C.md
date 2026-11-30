@@ -26,7 +26,7 @@ contexto/product-marketing.md manda na voz. Este arquivo acrescenta os tipos de 
 - Destaque: uma palavra por slide, com *asteriscos* na capa e no fecho e **negrito** no corpo.
 - Formato: 1080 x 1350. Rodapé: nome do quadro à esquerda e numeração à direita.
 - Capa: "Deslize para ler". Fecho: aforismo, CTA e logo.
-- Imagens: só elementos gráficos da marca. Sem foto, print ou logo de terceiros.
+- Imagens: elementos gráficos da marca, fotos da Unsplash (licença livre, crédito na legenda) e fotos do Edson. Recorte de jornal sempre recriado. Sem print, foto da matéria ou logo de veículo. Regra completa no REGRAS.md, seção 4.
 
 ## 4. Os 9 tipos adaptados
 
@@ -102,7 +102,7 @@ Regras: o lado velho é um jeito de funcionar, nunca uma pessoa, colega ou abord
 Regras: contra frases da autoajuda e do senso comum, nunca contra pessoa, marca ou colega.
 
 ### 4.8 Storytelling · Avulso (raro)
-Só com a história do próprio Edson e com fatos que ele der. Nunca paciente, nem disfarçado. Sem fotos.
+Só com a história do próprio Edson e com fatos que ele der. Nunca paciente, nem disfarçado. Fotos só do próprio Edson.
 
 ### 4.9 Vitrine · Lançamentos
 Só livros, IAD e Formação P3C, com imagens que o Edson enviar. Sem urgência nem escassez.
