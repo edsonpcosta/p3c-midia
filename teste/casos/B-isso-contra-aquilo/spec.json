@@ -1,0 +1,62 @@
+{
+  "quadro": "P3C",
+  "tipo_carrossel": "isso contra aquilo",
+  "capas_alternativas": [
+    "O alívio passa e o *padrão* fica",
+    "4 situações em que aliviar não alcança o *padrão*"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Aliviar o sintoma ou entender o *padrão*"
+    },
+    {
+      "tipo": "texto",
+      "paragrafos": [
+        "Aliviar ajuda a atravessar o dia, e tem o seu lugar.",
+        "Quando o sintoma volta sempre, vale entender o **padrão** que o produz. Veja a diferença em quatro situações comuns."
+      ]
+    },
+    {
+      "tipo": "item",
+      "num": "1",
+      "titulo": "A ansiedade antes de uma reunião",
+      "paragrafos": [
+        "Aliviar: respirar fundo e tomar um café antes de entrar.",
+        "**Entender:** notar que ela aparece sempre que alguém vai avaliar você, e perguntar desde quando ser avaliado pesa tanto."
+      ]
+    },
+    {
+      "tipo": "item",
+      "num": "2",
+      "titulo": "A briga que se repete",
+      "paragrafos": [
+        "Aliviar: pedir desculpas para encerrar o assunto.",
+        "**Entender:** perceber que o roteiro é o mesmo há anos, com pessoas diferentes, e procurar onde ele começou."
+      ]
+    },
+    {
+      "tipo": "item",
+      "num": "3",
+      "titulo": "O sim para tudo",
+      "paragrafos": [
+        "Aliviar: aceitar mais uma tarefa para não decepcionar.",
+        "**Entender:** perguntar quando dizer não começou a parecer arriscado, e o que se perdia ao discordar."
+      ]
+    },
+    {
+      "tipo": "item",
+      "num": "4",
+      "titulo": "O peso do domingo",
+      "paragrafos": [
+        "Aliviar: maratonar uma série para não pensar na segunda.",
+        "**Entender:** notar que o peso chega antes de qualquer tarefa, e perguntar que papel a segunda-feira obriga a vestir."
+      ]
+    },
+    {
+      "tipo": "fecho",
+      "aforismo": "O que volta toda semana merece ser *entendido*.",
+      "cta": "Agende sua primeira conversa"
+    }
+  ]
+}

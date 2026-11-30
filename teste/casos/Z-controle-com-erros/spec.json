@@ -1,0 +1,22 @@
+{
+  "quadro": "P3C",
+  "tipo_carrossel": "isso contra aquilo",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Olá! Hoje vamos falar sobre como aliviar o sintoma sem entender nada"
+    },
+    {
+      "tipo": "texto",
+      "paragrafos": [
+        "Você é ansioso — e isso não é fraqueza, é estrutura.",
+        "Últimas vagas para a cura definitiva com o melhor psicólogo da cidade."
+      ]
+    },
+    {
+      "tipo": "fecho",
+      "aforismo": "Siga para *mais*.",
+      "cta": "Siga o perfil"
+    }
+  ]
+}
