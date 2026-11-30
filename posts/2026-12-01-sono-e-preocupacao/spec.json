@@ -1,0 +1,49 @@
+{
+  "quadro": "Termômetro Emocional",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "A noite pode ter sido melhor do que a *memória* conta"
+    },
+    {
+      "tipo": "dado",
+      "numero": "15 a 20",
+      "legenda": "minutos a menos de sono **relatado** a cada ponto na escala de preocupação. No aparelho de pulso, a diferença não apareceu.",
+      "fonte": "DeCamp e Pantesco, Villanova University, Personality and Individual Differences, 2026"
+    },
+    {
+      "tipo": "texto",
+      "paragrafos": [
+        "Pesquisadores nos EUA acompanharam 134 universitários por cinco noites com um aparelho de pulso que registra o sono.",
+        "Quem tinha mais tendência à preocupação, traço que a psicologia chama de neuroticismo, disse dormir menos. O aparelho registrou noites parecidas com as dos outros."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "paragrafos": [
+        "Para os autores, esse traço parece mais ligado à forma como a pessoa **percebe, lembra e conta** o próprio sono do que ao sono em si.",
+        "O aparelho viu noites parecidas. A lembrança delas saiu mais curta."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "paragrafos": [
+        "Esse jeito de ler a própria experiência costuma ter origem. Muitas vezes, quem cresceu num ambiente imprevisível aprendeu cedo a ficar de olho em tudo.",
+        "Na vida adulta, o padrão segue ativo e chega até a cama. Os minutos acordados ficam mais gravados que as horas de descanso."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "paragrafos": [
+        "O cansaço que a pessoa sente é real e merece cuidado.",
+        "Às vezes, o que pede atenção é o **alarme interno** que passa a noite contando as horas. Perceber esse alarme já tira um peso da noite seguinte."
+      ]
+    },
+    {
+      "tipo": "fecho",
+      "aforismo": "Uma mente em alerta conta a noite pelo que *faltou*.",
+      "cta": "Agende sua primeira conversa",
+      "fonte": "Personality and Individual Differences (2026), via PsyPost, 26/11/2026"
+    }
+  ]
+}
