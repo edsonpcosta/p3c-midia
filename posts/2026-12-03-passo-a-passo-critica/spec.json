@@ -1,0 +1,65 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "passo a passo",
+ "capas_alternativas": [
+  "Quando a crítica chega antes da *calma*",
+  "Receber crítica sem se *defender* no automático"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "4 passos para receber uma *crítica* sem reagir no automático"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Diante de uma crítica, a resposta costuma sair antes de qualquer reflexão.",
+    "Defender-se no **automático** protege por um minuto e desgasta a conversa inteira."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "1",
+   "titulo": "Faça uma pausa antes de responder",
+   "paragrafos": [
+    "Alguns segundos tiram a pressa da reação. O silêncio curto também é uma **resposta**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "2",
+   "titulo": "Separe o conteúdo do tom",
+   "paragrafos": [
+    "O que foi dito pode ter algo útil, mesmo quando o jeito incomodou. Olhar cada parte em separado evita descartar **tudo**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "3",
+   "titulo": "Repare no ponto que doeu",
+   "paragrafos": [
+    "Às vezes a crítica toca num lugar que já doía antes dela. Perguntar desde quando esse ponto é sensível leva o olhar para a **história**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "4",
+   "titulo": "Responda depois, se precisar",
+   "paragrafos": [
+    "Nem toda crítica pede resposta na hora. Voltar ao assunto com calma também é **responder**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "A crítica pode continuar incomodando por um tempo.",
+    "Se ela sempre acerta o mesmo lugar, esse lugar merece **conversa**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "Algumas críticas pedem defesa. Outras pedem *escuta*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}

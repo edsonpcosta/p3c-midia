@@ -1,0 +1,62 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "isso contra aquilo",
+ "capas_alternativas": [
+  "Pausa que descansa e pausa que *anestesia*",
+  "O que sobra *depois* da pausa"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Descansar ou *anestesiar*"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Os dois parecem pausa, e só um devolve energia.",
+    "A diferença aparece no que sobra **depois**. Veja em quatro cenas."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "1",
+   "titulo": "Depois do trabalho",
+   "paragrafos": [
+    "Anestesiar: rolar o feed até perder a noção da hora.",
+    "**Descansar:** desligar a tela e deixar o corpo saber que o dia acabou."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "2",
+   "titulo": "No fim de semana",
+   "paragrafos": [
+    "Anestesiar: encher a agenda para não sobrar tempo vazio.",
+    "**Descansar:** deixar um tempo sem plano e ver o que aparece."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "3",
+   "titulo": "Depois de uma briga",
+   "paragrafos": [
+    "Anestesiar: comer ou comprar até o incômodo passar.",
+    "**Descansar:** esperar a emoção baixar e perguntar o que ela pedia."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "4",
+   "titulo": "Antes de dormir",
+   "paragrafos": [
+    "Anestesiar: assistir até o sono vencer pelo cansaço.",
+    "**Descansar:** diminuir as luzes e as telas um pouco antes de deitar."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "A anestesia passa. O *descanso* fica.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}

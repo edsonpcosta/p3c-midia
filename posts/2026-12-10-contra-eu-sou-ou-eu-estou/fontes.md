@@ -1,0 +1,5 @@
+- Material de estudo: "Quando o sintoma vira identidade", versão 1, 02/12/2026 (D:\CRIAÇÕES CLAUDE\ESTUDOS P3C). Referências conferidas no Crossref pelo próprio material.
+- Oris, L., Luyckx, K., Rassart, J., Goubert, L., Goossens, E., Apers, S., et al. (2018). Illness identity in adults with a chronic illness. Journal of Clinical Psychology in Medical Settings, 25(4), 429–440. https://doi.org/10.1007/s10880-018-9552-0 (engolfamento, rejeição, aceitação e enriquecimento; validação transversal, amostras de doenças físicas crônicas)
+- Corrigan, P. W., Larson, J. E., & Rüsch, N. (2009). Self-stigma and the "why try" effect. World Psychiatry, 8(2), 75–81. https://doi.org/10.1002/j.2051-5545.2009.tb00218.x (cena 2, efeito "pra que tentar?")
+- Leitura P3C: ontologia do "estar" (livro P3C, item 8.2).
+- Cuidado aplicado: as frases do lado "Eu sou" são exemplos de linguagem, sem ridicularizar quem fala assim; a legenda não afirma causa.
