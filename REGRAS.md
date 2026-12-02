@@ -75,7 +75,7 @@ Ler `contexto/product-marketing.md` antes de escrever.
 
 ## 7. Legenda
 
-- De 3 a 5 parágrafos curtos; primeira linha forte.
+- De 3 a 5 parágrafos curtos; primeira linha forte, com as palavras que a pessoa digitaria na busca do Instagram ou do TikTok (ex.: "ansiedade na adolescência").
 - Para pesquisa e notícia: "Fonte: autor ou veículo, data" e o link.
 - Fecho: "Agende sua primeira conversa pelo link na bio."
 - Hashtags: de 5 a 8, sempre #psicologiadastrescamadas.
@@ -86,6 +86,7 @@ Ler `contexto/product-marketing.md` antes de escrever.
 2. Toda referência citada foi conferida e existe (citation-management).
 3. As regras éticas da seção 3 foram respeitadas.
 4. Cada slide foi olhado, sem texto cortado ou layout quebrado.
+5. Slides e legenda passaram pela skill marketing:brand-review contra a voz P3C (seção 5) e as regras éticas: nenhuma promessa sem base, nenhum termo proibido.
 
 Se qualquer trava falhar, nada vai ao ar: o post fica como rascunho no Metricool (draft: true) e o Edson recebe um aviso dizendo o que falhou.
 
@@ -104,7 +105,13 @@ Se qualquer trava falhar, nada vai ao ar: o post fica como rascunho no Metricool
 - Acrescentar uma linha em `temas_usados.md` e atualizar `rodizio.md`.
 - Commit e push na main, como Edson Costa.
 
-## 11. Vídeos animados (em teste)
+## 11. Relatório mensal
+
+- No primeiro dia útil de cada mês, usar a skill marketing:performance-report com os dados do Metricool do mês anterior.
+- Comparar os 9 estilos e as três categorias (atrair, gerar confiança, convidar) em salvamentos, compartilhamentos, visitas ao perfil e cliques no link.
+- Entregar ao Edson em uma página curta: o que funcionou, o que não funcionou e até três ajustes propostos. Nenhum ajuste entra nas regras sem a aprovação dele.
+
+## 12. Vídeos animados (em teste)
 
 - Modelo de teste: `modelo/video_noticia.html` (1080x1920, até 1 minuto, trilha própria sem direitos de terceiros).
 - Ainda não entram na publicação automática. Só são publicados com o OK do Edson.
