@@ -6,3 +6,10 @@
 | 2026-11-28 | Leitura P3C | Black Friday: comprar parcelado para se aliviar | Serasa Experian (29/10/2026); CNC via Folhapress (26/11/2026) |
 | 2026-12-01 | Termômetro Emocional | Preocupação e a noite lembrada mais curta que a real | Personality and Individual Differences (DeCamp e Pantesco, 2026), via PsyPost (26/11/2026) e Nazology (07/11/2026) |
 | 2026-12-02 | Notícia | Quando o diagnóstico vira identidade na adolescência | Yemini Gueta et al. (2026), Frontiers in Public Health |
+| 2026-12-03 | Passo a passo | Receber uma crítica sem reagir no automático | - |
+| 2026-12-04 | Lista | 5 sinais de que você vive se preparando para o pior | - |
+| 2026-12-05 | Opinião forte | Saber o nome do que você sente não basta | - |
+| 2026-12-07 | Pra salvar | 9 perguntas para fazer antes de reagir | - |
+| 2026-12-08 | Isso contra aquilo | Descansar ou anestesiar | - |
+| 2026-12-09 | Opinião forte | Um diagnóstico não define a sua identidade | Ver fontes.md |
+| 2026-12-10 | Isso contra aquilo | Eu sou ou eu estou | Ver fontes.md |

@@ -2,8 +2,18 @@
 
 Ordem: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Estudo de caso · 6 Pra salvar · 7 Notícia · 8 Vitrine · 9 Isso contra aquilo
 
-Próximo estilo: **1 Passo a passo** (quinta, 03/12/2026; depois segue de segunda a sábado)
+Até 10/12 a agenda está ocupada pelos carrosséis já aprovados (soltos a pedido do Edson em 02/12).
+A partir de 11/12, a fábrica produz os novos seguindo os estilos que ainda não saíram nesta volta, e depois retoma a ordem:
 
-| Data | Estilo | Categoria | Tema |
-|---|---|---|---|
-| 2026-12-02 | 7 Notícia (fora do rodízio, postado a pedido do Edson) | Atrair | Quando o diagnóstico vira identidade na adolescência |
+Próximos: **3 Storytelling (sex 11/12)** · 5 Estudo de caso (sáb 12/12) · 7 Notícia (seg 14/12) · 8 Vitrine (ter 15/12) · depois 1 Passo a passo, 2 Lista, 3 Storytelling…
+
+| Data | Estilo | Categoria | Tema | Buffer |
+|---|---|---|---|---|
+| 2026-12-02 | 7 Notícia (fora do rodízio) | Atrair | Quando o diagnóstico vira identidade na adolescência | publicado pelo Metricool |
+| 2026-12-03 | 1 Passo a passo | Atrair | Receber uma crítica sem reagir no automático | agendado |
+| 2026-12-04 | 2 Lista | Atrair | 5 sinais de que você vive se preparando para o pior | agendado |
+| 2026-12-05 | 4 Opinião forte | Gerar confiança | Saber o nome do que você sente não basta | agendado |
+| 2026-12-07 | 6 Pra salvar | Atrair | 9 perguntas para fazer antes de reagir | agendado |
+| 2026-12-08 | 9 Isso contra aquilo | Gerar confiança | Descansar ou anestesiar | agendado |
+| 2026-12-09 | 4 Opinião forte | Gerar confiança | Um diagnóstico não define a sua identidade | agendado |
+| 2026-12-10 | 9 Isso contra aquilo | Atrair | Eu sou ou eu estou | agendado |
