@@ -1,0 +1,13 @@
+{
+  "quadro": "Origem | Formato | Excesso",
+  "tipo_carrossel": "notícia",
+  "capas_alternativas": ["O 13º caiu. Quanto dele é *seu*?", "Quando todo dinheiro extra vira *tapa-buraco*"],
+  "slides": [
+    {"tipo": "capa", "titulo": "O dinheiro extra que já chega com *destino*"},
+    {"tipo": "recorte", "veiculo": "Economic News Brasil", "data": "11/11/2026", "manchete": "Primeira parcela do 13º tem de cair na conta até 30 de novembro"},
+    {"tipo": "texto", "paragrafos": ["A primeira parcela costuma ser metade do salário e vem sem desconto de INSS e Imposto de Renda.", "Para muita gente, é o **respiro** mais esperado do ano."]},
+    {"tipo": "texto", "paragrafos": ["Antes de cair na conta, o dinheiro já foi dividido em contas, presentes e promessas.", "Quando todo extra vira tapa-buraco, fica difícil sentir que alguma coisa é **sua**."]},
+    {"tipo": "texto", "paragrafos": ["O mesmo padrão aparece longe do dinheiro. A folga no trabalho vira tarefa, o fim de semana vira compromisso.", "Existe lugar para **descanso** na sua agenda?"]},
+    {"tipo": "fecho", "aforismo": "Folga que vira obrigação deixa de ser *folga*.", "cta": "Agende sua primeira conversa"}
+  ]
+}

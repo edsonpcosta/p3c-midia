@@ -1,0 +1,46 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "notícia",
+ "capas_alternativas": [
+  "O mês que cobra o ano *inteiro*",
+  "Nem tudo precisa *fechar* até o dia 31"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Dezembro chegou, e com ele a *pressa* de fechar o ano"
+  },
+  {
+   "tipo": "recorte",
+   "veiculo": "Olhar Digital",
+   "data": "22/12/2025",
+   "manchete": "\"Dezembrite\" vira o apelido do peso emocional do fim de ano"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "O termo é popular e fica fora dos manuais de psiquiatria.",
+    "Mesmo assim, descreve emoções que costumam crescer em **dezembro**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Metas que não saíram do papel, festas que pedem alegria, contas que chegam juntas.",
+    "Dezembro cobra o ano **inteiro** de uma vez."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Vale separar o que é seu do que é só expectativa do calendário.",
+    "Nem tudo precisa **fechar** até o dia 31."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "O ano termina no dia 31. A sua *história* continua.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}

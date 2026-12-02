@@ -1,0 +1,41 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "vitrine",
+ "capas_alternativas": [
+  "*Inveja*, o Inimigo Silencioso",
+  "O sentimento que ninguém *admite*"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Um livro sobre a *inveja*"
+  },
+  {
+   "tipo": "livro",
+   "legenda": "Inveja, o Inimigo Silencioso"
+  },
+  {
+   "tipo": "citacao",
+   "texto": "[CONFERIR] Um trecho curto do livro, escolhido por você.",
+   "legenda": "Um trecho"
+  },
+  {
+   "tipo": "livro",
+   "legenda": "Lida pelas três camadas",
+   "angulo": "lado"
+  },
+  {
+   "tipo": "info",
+   "legenda": "Lançamento",
+   "linhas": [
+    "[CONFERIR] Data de lançamento",
+    "[CONFERIR] Onde comprar"
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "A inveja fala baixo. Este livro a escuta com *calma*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}

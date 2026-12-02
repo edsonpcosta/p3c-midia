@@ -1,0 +1,54 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "storytelling",
+ "capas_alternativas": [
+  "O nome que eu não dou na primeira *conversa*",
+  "Uma hipótese que *muda* com você"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Por que eu não começo pelo *diagnóstico*"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Logo no começo, muita gente me pergunta qual é o nome do que sente.",
+    "[CONFERIR] Quando você percebeu, no consultório, que o nome sozinho não bastava?"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Um rótulo descreve o que aparece.",
+    "Ele pouco conta sobre como aquilo se **formou**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Por isso eu trabalho com uma hipótese, e não com um rótulo.",
+    "Eu a chamo de Hipótese Clínica Estrutural **Revisável**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "A primeira fase é rastrear essa hipótese.",
+    "Eu verifico o que é real, o quanto está comprometido e qual **caminho** seguir."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "A hipótese muda conforme a pessoa muda.",
+    "Ela acompanha quem está ali, em vez de prender essa pessoa num **nome**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "Antes do nome, vem a *história*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}

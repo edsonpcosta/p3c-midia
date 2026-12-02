@@ -1,0 +1,59 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "lista",
+ "capas_alternativas": [
+  "Viver em *alerta* cansa mais do que o problema",
+  "Sempre pronto para o *pior*?"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "5 sinais de que você vive se preparando para o *pior*"
+  },
+  {
+   "tipo": "item",
+   "num": "1",
+   "titulo": "Você ensaia conversas que nem aconteceram",
+   "paragrafos": [
+    "A discussão já teve várias versões antes do primeiro encontro. Ensaiar demais costuma ser um jeito de tentar controlar o **imprevisível**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "2",
+   "titulo": "A boa notícia chega com desconfiança",
+   "paragrafos": [
+    "Quando algo dá certo, a pergunta é quanto tempo vai durar. A alegria vem sempre acompanhada de um **mas**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "3",
+   "titulo": "O silêncio parece ameaça",
+   "paragrafos": [
+    "Uma mensagem sem resposta vira sinal de problema. Quem aprendeu cedo a ler o ambiente procura **perigo** até na pausa."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "4",
+   "titulo": "Descansar dá culpa",
+   "paragrafos": [
+    "Parar parece descuido, como se algo fosse escapar no minuto de folga. O corpo deita, e a cabeça segue de **plantão**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "5",
+   "titulo": "O plano B vem antes do plano A",
+   "paragrafos": [
+    "Antes de começar, a saída para quando der errado já está pronta. Prever tudo cansa mais do que o próprio **problema**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "Quem vive de sentinela esquece como é *descansar*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}

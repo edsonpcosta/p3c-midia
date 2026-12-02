@@ -1,0 +1,13 @@
+{
+  "quadro": "Origem | Formato | Excesso",
+  "tipo_carrossel": "vitrine",
+  "capas_alternativas": ["A P3C em *livro*", "Três camadas, um *livro*"],
+  "slides": [
+    {"tipo": "foto", "titulo": "O livro da *P3C*", "foto": "Foto 1 · a melhor: o livro inteiro de frente"},
+    {"tipo": "foto", "legenda": "Psicologia das Três Camadas", "foto": "Foto 2 · a segunda melhor: o livro na mesa do consultório"},
+    {"tipo": "foto", "legenda": "Origem, Formato e Excesso", "foto": "Foto 3 · detalhe em close do sumário"},
+    {"tipo": "foto", "legenda": "Duas décadas de consultório", "foto": "Foto 4 · outro ângulo com o mesmo enquadramento"},
+    {"tipo": "foto", "legenda": "Na mão de quem lê", "foto": "Foto 5 · em uso, alguém lendo sem mostrar o rosto"},
+    {"tipo": "fecho", "aforismo": "Um método nasce da escuta. Um livro guarda o *caminho*.", "cta": "Agende sua primeira conversa"}
+  ]
+}

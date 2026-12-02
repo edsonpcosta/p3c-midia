@@ -1,0 +1,13 @@
+{
+  "quadro": "Origem | Formato | Excesso",
+  "tipo_carrossel": "opinião forte",
+  "capas_alternativas": ["Prometer mudar é o jeito mais comum de *repetir*", "Disciplina sozinha não alcança a *origem*"],
+  "slides": [
+    {"tipo": "capa", "titulo": "Força de vontade não *resolve* padrão"},
+    {"tipo": "texto", "paragrafos": ["Um padrão precisa ser **entendido** antes de ser vencido.", "Quem só tenta vencer costuma perder para a mesma cena."]},
+    {"tipo": "texto", "paragrafos": ["O conselho comum pede disciplina e promessa.", "A P3C pergunta de onde vem o impulso, como ele se fixou e onde ele **transborda** hoje."]},
+    {"tipo": "texto", "paragrafos": ["Se fosse questão de vontade, bastaria querer.", "Muita gente quer de verdade e mesmo assim repete. A repetição mostra que existe algo **anterior** à decisão."]},
+    {"tipo": "texto", "paragrafos": ["Brigar com um padrão sem entender a origem é secar o chão com a **torneira** aberta."]},
+    {"tipo": "fecho", "aforismo": "Vontade ajuda a começar. Entender ajuda a *sair*.", "cta": "Agende sua primeira conversa"}
+  ]
+}

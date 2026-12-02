@@ -1,0 +1,67 @@
+{
+ "tipo_carrossel": "isso contra aquilo",
+ "capa_bom": "segundo",
+ "rotulos": [
+  "Eu sou",
+  "Eu estou"
+ ],
+ "capas_alternativas": [
+  "A palavra que muda como você se *vê*",
+  "Ser ou *estar* num diagnóstico"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Eu sou ou eu *estou*"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "A diferença cabe num verbo.",
+    "Quando a condição ocupa o centro de quem a pessoa é, a pesquisa fala em **engolfamento**. Veja quatro cenas."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "1",
+   "titulo": "Ao falar da ansiedade",
+   "paragrafos": [
+    "Eu sou ansioso, sempre fui assim.",
+    "Estou ansioso, e quero entender o que me deixa **assim**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "2",
+   "titulo": "Diante de uma meta",
+   "paragrafos": [
+    "Pra que tentar? Com o meu diagnóstico não adianta.",
+    "Estou num momento difícil. Dá para começar **pequeno**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "3",
+   "titulo": "Ao receber um diagnóstico",
+   "paragrafos": [
+    "Agora eu sei quem eu sou.",
+    "Agora eu sei o que estou vivendo. O resto continua **meu**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "4",
+   "titulo": "Ao se apresentar",
+   "paragrafos": [
+    "Prazer, eu sou a pessoa da depressão.",
+    "Eu estou tratando uma depressão. Também sou muitas outras **coisas**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "O que você sente é real. A sua história continua *maior*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ],
+ "quadro": "Origem | Formato | Excesso"
+}

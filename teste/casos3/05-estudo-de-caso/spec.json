@@ -1,0 +1,54 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "estudo de caso",
+ "capas_alternativas": [
+  "O celular abre e fecha o *dia*",
+  "A noite que a tela *ocupa*"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "1 em cada 3 pessoas ouvidas perde *sono* por causa das telas"
+  },
+  {
+   "tipo": "dado",
+   "numero": "34,2%",
+   "legenda": "dormiram menos do que gostariam por causa das telas várias vezes por semana ou quase todo **dia**.",
+   "fonte": "Renata Rivetti e Instituto IDEIA, 2026"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Foram ouvidos 1.542 adultos de todas as regiões do Brasil entre 2 e 4 de outubro de 2026.",
+    "A pergunta olhou para o mês anterior à **pesquisa**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "O celular abre e fecha o dia de cerca de metade dos participantes.",
+    "Muitas vezes a tela ocupa o espaço onde o pensamento poderia **descansar**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Celular no início e no fim do dia, para cerca de metade.",
+    "Sono perdido por causa das telas, para 34,2%."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Na sua noite, a tela costuma ocupar o lugar de quê?",
+    "A resposta pode mostrar se ela funciona como pausa ou como **anestesia**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "Quando a tela ocupa a noite, o *silêncio* perde lugar.",
+   "cta": "Agende sua primeira conversa",
+   "fonte": "Renata Rivetti e Instituto IDEIA, 2026"
+  }
+ ]
+}

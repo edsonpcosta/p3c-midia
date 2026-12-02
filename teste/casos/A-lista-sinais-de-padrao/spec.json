@@ -1,0 +1,59 @@
+{
+  "quadro": "P3C",
+  "tipo_carrossel": "lista",
+  "capas_alternativas": [
+    "A briga é outra, o *roteiro* é o mesmo",
+    "O que se repete na sua vida tem *origem*"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "5 sinais de que um *padrão* está decidindo por você"
+    },
+    {
+      "tipo": "item",
+      "num": "1",
+      "titulo": "A mesma briga com pessoas diferentes",
+      "paragrafos": [
+        "Muda o parceiro ou o chefe, e a discussão segue o mesmo roteiro. Quando o enredo se repete com pessoas diferentes, vale perguntar de onde vem esse roteiro."
+      ]
+    },
+    {
+      "tipo": "item",
+      "num": "2",
+      "titulo": "A reação chega antes do pensamento",
+      "paragrafos": [
+        "A resposta sai pronta e rápida demais, e depois vem o arrependimento. Reações automáticas costumam ter sido aprendidas muito cedo."
+      ]
+    },
+    {
+      "tipo": "item",
+      "num": "3",
+      "titulo": "O cansaço não passa com descanso",
+      "paragrafos": [
+        "Nem as férias tiram o peso. Às vezes o que cansa é o esforço constante de se manter no controle."
+      ]
+    },
+    {
+      "tipo": "item",
+      "num": "4",
+      "titulo": "Elogio incomoda mais que crítica",
+      "paragrafos": [
+        "Quando alguém reconhece algo bom, a vontade é mudar de assunto. A P3C chama isso de **Fenda de Reconhecimento**. Para quem aprendeu a sobreviver de outro jeito, o que é saudável parece estranho."
+      ]
+    },
+    {
+      "tipo": "item",
+      "num": "5",
+      "titulo": "Saber o que fazer e repetir o de sempre",
+      "paragrafos": [
+        "A cabeça já conhece o caminho, e o gesto volta ao antigo. Saber o que fazer ajuda pouco enquanto não se entende de onde vem o impulso."
+      ]
+    },
+    {
+      "tipo": "fecho",
+      "aforismo": "Um padrão perde força quando alguém olha para ele com *calma*.",
+      "cta": "Agende sua primeira conversa"
+    }
+  ]
+}

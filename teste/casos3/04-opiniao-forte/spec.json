@@ -1,0 +1,46 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "opinião forte",
+ "capas_alternativas": [
+  "Rótulo organiza. *História* explica.",
+  "O título não conta o *livro*"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Saber o nome do que você sente não *basta*"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Um nome organiza o que se sente.",
+    "A **história** de como aquilo se formou continua faltando."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "A internet ensina a se identificar com um rótulo em quinze segundos.",
+    "A P3C pergunta de onde aquilo veio, como ganhou forma e onde ele **transborda** hoje."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Duas pessoas com o mesmo rótulo podem ter caminhos opostos até ele.",
+    "Quem conhece só o nome trata as duas do mesmo **jeito**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Ler só o rótulo é como ler o título e achar que conhece o **livro**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "O nome é a capa. A *história* está dentro.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}

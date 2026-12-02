@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:url(montserrat-latin.woff2) format("woff2");font-weight:400 800;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:M;src:url(montserrat-latin-ext.woff2) format("woff2");font-weight:400 800}
+@font-face{font-family:L;src:url(../teste/v2/Lora-Variable.ttf) format("truetype");font-weight:400 700}
+@font-face{font-family:L;src:url(../teste/v2/Lora-Italic-Variable.ttf) format("truetype");font-style:italic;font-weight:400 700}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#F3EFE6}
+body{font-family:M;color:#1D1D1B;position:relative;
+ background-image:radial-gradient(rgba(0,0,0,.035) 1px,transparent 1px);background-size:5px 5px}
+.anim{animation-play-state:paused;animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes out{from{opacity:1;transform:none}to{opacity:0;transform:translateY(-50px)}}
+@keyframes line{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-260px) rotate(-9deg)}70%{opacity:1;transform:translateY(12px) rotate(-1deg)}100%{opacity:1;transform:rotate(-2deg)}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-260px)}}
+@keyframes hl{from{background-size:0% 100%}to{background-size:100% 100%}}
+@keyframes ink{from{color:#1D1D1B}to{color:#276B48}}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}70%{opacity:1;transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
+@keyframes strike{from{width:0}to{width:100%}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* fixos */
+.mast{position:absolute;left:96px;right:96px;top:150px;display:flex;justify-content:space-between;font-size:26px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.mastl{position:absolute;left:96px;right:96px;top:196px;height:3px;background:#1D1D1B;transform-origin:left}
+.foot{position:absolute;left:96px;right:96px;bottom:300px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#4a4a44}
+.prog{position:absolute;left:0;right:0;top:0;height:12px;background:#276B48;transform-origin:left}
+
+.scene{position:absolute;inset:0}
+.gw{position:absolute;left:40px;top:300px;font-family:L;font-style:italic;font-weight:600;font-size:300px;line-height:.8;color:rgba(39,107,72,.10);white-space:nowrap}
+h1{font-family:L;font-weight:700;font-size:112px;line-height:1.04;letter-spacing:-.01em}
+h1 .w{display:inline-block;margin-right:.22em}
+em{font-style:italic}
+.cap{position:absolute;left:96px;right:96px;top:720px}
+.cap .rule{height:3px;background:#1D1D1B;margin:56px 0 34px;transform-origin:left}
+.cap .sub{font-family:L;font-style:italic;font-size:44px;color:#4a4a44}
+
+.papel{position:absolute;left:84px;right:84px;top:560px;background:#FAF7EE;padding:70px 64px 80px;
+ box-shadow:0 30px 60px rgba(0,0,0,.14);clip-path:polygon(0 2%,6% 0,14% 1.5%,23% 0,35% 1.2%,48% 0,60% 1.6%,72% 0,85% 1.4%,100% 0,99.4% 30%,100% 62%,99% 100%,88% 98.4%,74% 100%,60% 98.6%,45% 100%,30% 98.2%,16% 100%,4% 98.6%,0 100%,.7% 55%)}
+.papel .cab{display:flex;justify-content:space-between;font-size:26px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;border-bottom:3px solid #1D1D1B;padding-bottom:14px}
+.papel h2{font-family:L;font-weight:700;font-size:78px;line-height:1.1;margin:44px 0 40px}
+.papel h2 .w{display:inline-block;margin-right:.22em}
+.papel .cred{font-size:28px;font-weight:800;letter-spacing:.08em;color:#276B48;text-transform:uppercase}
+.papel .nota{font-size:24px;color:#6a6a62;margin-top:10px}
+
+.kick{font-size:28px;font-weight:800;letter-spacing:.16em;color:#276B48;text-transform:uppercase}
+.col{position:absolute;left:96px;right:96px;top:520px;padding-left:44px}
+.col .bar{position:absolute;left:0;top:0;bottom:0;width:6px;background:#276B48;transform-origin:top}
+.num{font-family:L;font-weight:700;font-size:340px;line-height:.9;color:#276B48;margin:30px 0 0}
+.numl{font-family:L;font-size:52px;line-height:1.25;margin-top:16px}
+.p{font-family:L;font-size:50px;line-height:1.35;color:#2c2c28;margin-top:44px}
+.mk{background:linear-gradient(#CFE3D0,#CFE3D0) no-repeat left 78%/0% 38%;font-weight:700;color:#276B48;padding:0 4px}
+@keyframes mk{from{background-size:0% 38%}to{background-size:100% 38%}}
+
+/* órbita */
+.orb{position:absolute;left:0;right:0;top:860px;height:620px}
+.rot{position:absolute;left:50%;top:50%;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;background:#276B48;color:#F3EFE6;
+ display:flex;align-items:center;justify-content:center;font-family:L;font-style:italic;font-weight:700;font-size:60px}
+.sat{position:absolute;left:50%;top:50%;font-family:M;font-weight:800;font-size:34px;letter-spacing:.08em;text-transform:uppercase;
+ background:#FAF7EE;border:3px solid #1D1D1B;border-radius:40px;padding:16px 30px;white-space:nowrap}
+.ring{position:absolute;left:50%;top:50%;width:620px;height:384px;margin:-192px 0 0 -310px;border-radius:50%;border:3px dashed rgba(39,107,72,.45)}
+
+/* contraste */
+.vs{margin-top:70px}
+.vs .row{font-family:L;font-size:84px;font-weight:700;line-height:1.1;padding:34px 0;border-bottom:3px solid #1D1D1B;position:relative}
+.vs .row small{display:block;font-family:M;font-size:26px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#6a6a62;margin-bottom:12px}
+.vs .row.b{color:#276B48}
+
+/* fecho */
+.fecho{background:#F3EFE6}
+.fecho .top{position:absolute;left:0;right:0;top:0;height:22px;background:#5BA461}
+.fecho .eb{position:absolute;left:96px;top:520px;font-size:28px;font-weight:800;letter-spacing:.16em;color:#276B48;text-transform:uppercase}
+.fecho h1{position:absolute;left:96px;right:96px;top:600px;font-size:108px}
+.fecho h1 em{color:#276B48}
+.cta{position:absolute;left:96px;top:1090px;background:#082F29;color:#F7F7F2;font-weight:800;font-size:40px;padding:30px 52px;border-radius:60px}
+.logo{position:absolute;left:96px;top:1300px;width:440px}
+</style></head><body>
+<div class="prog anim" style="animation-name:prog;animation-duration:45s;animation-timing-function:linear"></div>
+
+<!-- jornal: fixo nas cenas 1 a 5 -->
+<div id="jornal" class="anim" style="position:absolute;inset:0;animation-name:out;animation-duration:.6s;animation-delay:37.4s">
+ <div class="mast anim" style="animation-name:fade;animation-duration:.6s"><span>Edição P3C</span><span>2 dez 2026</span></div>
+ <div class="mastl anim" style="animation-name:line;animation-duration:.9s;animation-delay:.1s"></div>
+ <div class="foot anim" style="animation-name:fade;animation-duration:.6s;animation-delay:.4s"><span>Origem | Formato | Excesso</span></div>
+</div>
+
+<!-- 1 capa 0–7 -->
+<div class="scene anim" style="animation-name:out;animation-duration:.6s;animation-delay:6.6s">
+ <div class="gw anim" style="animation-name:fade,drift;animation-duration:1.2s,8s;animation-timing-function:ease,linear">Identidade</div>
+ <div class="cap">
+  <h1 id="t1"></h1>
+  <div class="rule anim" style="animation-name:line;animation-duration:.8s;animation-delay:3.4s"></div>
+  <div class="sub anim" style="animation-name:up;animation-duration:.7s;animation-delay:3.8s">Uma pesquisa recente, lida pela P3C</div>
+ </div>
+</div>
+
+<!-- 2 recorte 7–14 -->
+<div class="scene anim" style="animation-name:fade,out;animation-duration:.01s,.6s;animation-delay:7.1s,13.6s">
+ <div class="papel anim" style="animation-name:drop;animation-duration:1s;animation-delay:7.1s">
+  <div class="cab"><span>Pesquisa</span><span>2026</span></div>
+  <h2 id="t2"></h2>
+  <div class="cred anim" style="animation-name:up;animation-duration:.6s;animation-delay:11.6s">Frontiers in Public Health · 2026</div>
+  <div class="nota anim" style="animation-name:fade;animation-duration:.6s;animation-delay:12s">Resumo da P3C a partir do estudo. Link na legenda.</div>
+ </div>
+</div>
+
+<!-- 3 o estudo 14–22 -->
+<div class="scene anim" style="animation-name:fade,out;animation-duration:.01s,.6s;animation-delay:14.2s,21.6s">
+ <div class="col">
+  <div class="bar anim" style="animation-name:grow;animation-duration:1s;animation-delay:14.2s"></div>
+  <div class="kick anim" style="animation-name:up;animation-duration:.6s;animation-delay:14.3s">O que o estudo fez</div>
+  <div class="num anim" style="animation-name:pop;animation-duration:.7s;animation-delay:14.6s"><span id="cnt">0</span></div>
+  <div class="numl anim" style="animation-name:up;animation-duration:.6s;animation-delay:15.8s">adolescentes de 16 a 18 anos, com ansiedade ou transtornos de humor.</div>
+  <div class="p anim" style="animation-name:up;animation-duration:.7s;animation-delay:17.4s">O jeito como o diagnóstico entrou na identidade se relacionou com o sofrimento. Um estudo pequeno, que mostra <span class="mk anim" style="animation-name:mk;animation-duration:.8s;animation-delay:19.2s">associação</span>.</div>
+ </div>
+</div>
+
+<!-- 4 o padrão 22–30 -->
+<div class="scene anim" style="animation-name:fade,out;animation-duration:.01s,.6s;animation-delay:22.2s,29.6s">
+ <div class="col" style="top:440px">
+  <div class="bar anim" style="animation-name:grow;animation-duration:1s;animation-delay:22.2s"></div>
+  <div class="kick anim" style="animation-name:up;animation-duration:.6s;animation-delay:22.3s">O padrão por trás</div>
+  <div class="p anim" style="margin-top:30px;font-size:58px;animation-name:up;animation-duration:.7s;animation-delay:22.6s">Quando o diagnóstico ocupa o centro, ele passa a explicar tudo.</div>
+ </div>
+ <div class="orb">
+  <div class="ring anim" style="animation-name:pop;animation-duration:.8s;animation-delay:24.4s"></div>
+  <div class="rot anim" style="animation-name:pop;animation-duration:.8s;animation-delay:24s">rótulo</div>
+  <div class="sat" id="s1">Gostos</div><div class="sat" id="s2">Amizades</div><div class="sat" id="s3">Planos</div>
+ </div>
+</div>
+
+<!-- 5 para pais 30–38 -->
+<div class="scene anim" style="animation-name:fade;animation-duration:.01s;animation-delay:30.2s">
+ <div class="col" style="top:470px">
+  <div class="bar anim" style="animation-name:grow;animation-duration:1s;animation-delay:30.2s"></div>
+  <div class="kick anim" style="animation-name:up;animation-duration:.6s;animation-delay:30.3s">Para pais e educadores</div>
+  <div class="p anim" style="margin-top:30px;font-size:58px;animation-name:up;animation-duration:.7s;animation-delay:30.6s">Vale ouvir como o jovem fala de si.</div>
+  <div class="vs">
+   <div class="row anim" style="animation-name:up;animation-duration:.7s;animation-delay:32s"><small>Diz que</small>tem ansiedade</div>
+   <div class="row b anim" style="animation-name:up;animation-duration:.7s;animation-delay:33.2s"><small>Diz que</small>é ansioso</div>
+  </div>
+  <div class="p anim" style="animation-name:up;animation-duration:.7s;animation-delay:34.6s">São histórias <span class="mk anim" style="animation-name:mk;animation-duration:.8s;animation-delay:35.6s">diferentes</span>.</div>
+ </div>
+</div>
+
+<!-- 6 fecho 38–45 -->
+<div class="scene fecho anim" style="animation-name:fade;animation-duration:.6s;animation-delay:38s">
+ <div class="top anim" style="transform-origin:left;animation-name:line;animation-duration:.8s;animation-delay:38.2s"></div>
+ <div class="eb anim" style="animation-name:up;animation-duration:.6s;animation-delay:38.4s">Psicologia das Três Camadas</div>
+ <h1 id="t6"></h1>
+ <div class="cta anim" style="animation-name:pop;animation-duration:.7s;animation-delay:41.6s">Agende sua primeira conversa</div>
+ <img class="logo anim" src="logo.png" style="animation-name:up;animation-duration:.8s;animation-delay:42.4s">
+ <div class="foot anim" style="animation-name:fade;animation-duration:.6s;animation-delay:42.6s"><span>Origem | Formato | Excesso</span></div>
+</div>
+
+<script>
+function words(id, html, t0, step){
+  const el=document.getElementById(id);
+  const parts=html.split(' ');
+  el.innerHTML=parts.map((w,i)=>{const d=(t0+i*step);
+    if(w.includes('*')){w=w.replace(/\*(.+?)\*/,`<em class="anim" style="animation-name:ink;animation-duration:.6s;animation-delay:${(d+.5).toFixed(2)}s">$1</em>`)}
+    return `<span class="w anim" style="animation-name:up;animation-duration:.5s;animation-delay:${d.toFixed(2)}s">${w}</span>`}).join('');
+}
+words('t1','Quando o diagnóstico vira *identidade* ainda na adolescência',.5,.26);
+words('t2','Estudo relaciona o jeito como adolescentes veem o próprio diagnóstico ao sofrimento',8.1,.24);
+words('t6','Um nome ajuda a entender. Ele não precisa virar *destino*.',38.8,.24);
+const sats=[document.getElementById('s1'),document.getElementById('s2'),document.getElementById('s3')];
+function setTime(t){
+  document.getAnimations().forEach(a=>{a.pause();a.currentTime=t*1000});
+  // contador 43
+  const c=Math.max(0,Math.min(1,(t-14.7)/1.1));
+  document.getElementById('cnt').textContent=Math.round(43*(1-Math.pow(1-c,3)));
+  // satélites: entram de longe e passam a orbitar o rótulo
+  sats.forEach((s,i)=>{
+    const st=25+i*.5, k=Math.max(0,Math.min(1,(t-st)/1.2)), e=1-Math.pow(1-k,3);
+    const ang=(i*120-90+ (t-25)*24)*Math.PI/180;
+    const r=310+ (1-e)*420;
+    const x=Math.cos(ang)*r, y=Math.sin(ang)*r*0.62;
+    s.style.opacity=e; s.style.transform=`translate(-50%,-50%) translate(${x}px,${y}px)`;
+  });
+}
+window.setTime=setTime;
+</script>
+</body></html>

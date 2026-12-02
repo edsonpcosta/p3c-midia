@@ -1,0 +1,52 @@
+{
+ "tipo_carrossel": "opinião forte",
+ "palavra_fundo": "SOU",
+ "duo": [
+  "Quando vira identidade",
+  "A P3C pergunta"
+ ],
+ "icone": "mapa",
+ "capas_alternativas": [
+  "Você *tem* um diagnóstico. Ele não fala por você.",
+  "Cuidado com o verbo *ser*"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Um diagnóstico não define a sua *identidade*"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Reconhecer o que você vive é importante.",
+    "O problema começa quando o diagnóstico passa a responder por **você**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "“Eu sou depressivo.” A condição passa a ocupar o centro da vida.",
+    "A P3C pergunta o que você está vivendo e desde quando. O verbo muda para **estar**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Uma revisão de 111 estudos encontrou o mesmo padrão em vários países.",
+    "Quando o diagnóstico vira identidade, a pessoa tende a perder **esperança** e autoestima."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Um diagnóstico é um mapa de onde você está. Ninguém precisa morar no **mapa**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "Reconheça o que você vive. Não deixe que isso fale por *você*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ],
+ "quadro": "Origem | Formato | Excesso"
+}

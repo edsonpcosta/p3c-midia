@@ -1,0 +1,14 @@
+{
+  "quadro": "Origem | Formato | Excesso",
+  "tipo_carrossel": "estudo de caso",
+  "capas_alternativas": ["A solidão que aparece no meio das *pessoas*", "Estar acompanhado e se sentir *acompanhado*"],
+  "slides": [
+    {"tipo": "capa", "titulo": "Mais de 1 em 3 pessoas ouvidas relatou *solidão* recente"},
+    {"tipo": "dado", "numero": "36,5%", "legenda": "dos participantes relataram **solidão** nas duas semanas anteriores à pesquisa.", "fonte": "Instituto Cactus e AtlasIntel, Panorama da Saúde Mental 2026"},
+    {"tipo": "texto", "paragrafos": ["Foram ouvidas 4.601 pessoas com mais de 16 anos entre abril e junho de 2026, numa pesquisa on-line.", "O próprio estudo avisa que o índice acompanha a população e não serve de **diagnóstico** individual."]},
+    {"tipo": "texto", "paragrafos": ["A solidão costuma ser lida como falta de gente por perto.", "Muitas vezes ela aparece no meio das pessoas, quando falta um lugar onde se possa ser **visto** de verdade."]},
+    {"tipo": "texto", "paragrafos": ["No índice de saúde mental do estudo, que vai de 0 a 1.000, quem não relatou solidão marcou 782.", "Quem relatou solidão com mais frequência marcou **383**."]},
+    {"tipo": "texto", "paragrafos": ["Quando a solidão aparece, é longe das pessoas ou no meio delas?", "A resposta pode dizer algo sobre o **vínculo**, e vínculo se aprende cedo."]},
+    {"tipo": "fecho", "aforismo": "Estar perto de alguém e se sentir *acompanhado* são experiências diferentes.", "cta": "Agende sua primeira conversa", "fonte": "Instituto Cactus e AtlasIntel, Panorama da Saúde Mental 2026"}
+  ]
+}

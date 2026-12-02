@@ -1,0 +1,55 @@
+{
+ "tipo_carrossel": "notícia",
+ "edicao": "2 dez 2026",
+ "palavra_fundo": "Identidade",
+ "selo_recorte": "Pesquisa",
+ "subtitulo": "Uma pesquisa recente, lida pela P3C",
+ "chamadas": {
+  "3": "O que o estudo fez",
+  "4": "O padrão por trás",
+  "5": "Para pais e educadores"
+ },
+ "capas_alternativas": [
+  "Como um jovem fala de si diz *muito*",
+  "Diagnóstico no *centro* da adolescência"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Quando o diagnóstico vira *identidade* ainda na adolescência"
+  },
+  {
+   "tipo": "recorte",
+   "veiculo": "Frontiers in Public Health",
+   "data": "2026",
+   "manchete": "Estudo relaciona o jeito como adolescentes veem o próprio diagnóstico ao sofrimento"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "O estudo ouviu 43 adolescentes de 16 a 18 anos com ansiedade ou transtornos de humor.",
+    "O jeito como o diagnóstico entrou na identidade se relacionou com o sofrimento. É um estudo pequeno, que mostra **associação**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Quando o diagnóstico ocupa o centro, ele passa a explicar tudo.",
+    "Gostos, amizades e planos começam a girar em torno do **rótulo**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Vale ouvir como o jovem fala de si.",
+    "Dizer que tem ansiedade e dizer que é ansioso contam histórias **diferentes**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "Um nome ajuda a entender. Ele não precisa virar *destino*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ],
+ "quadro": "Origem | Formato | Excesso"
+}

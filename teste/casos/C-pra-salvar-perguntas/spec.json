@@ -1,0 +1,66 @@
+{
+  "quadro": "P3C",
+  "tipo_carrossel": "pra salvar",
+  "capas_alternativas": [
+    "Antes de dizer *sou assim mesmo*, responda estas perguntas",
+    "12 perguntas sobre de onde vem o seu *padrão*"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "12 perguntas para começar a olhar o seu *padrão*"
+    },
+    {
+      "tipo": "item",
+      "num": "01",
+      "titulo": "Sobre a Origem",
+      "paragrafos": [
+        "Como o desconforto passava na casa onde você cresceu?",
+        "Quem acalmava você, e de que jeito?",
+        "Como você percebia que era visto em casa?"
+      ]
+    },
+    {
+      "tipo": "item",
+      "num": "02",
+      "titulo": "Sobre o Formato",
+      "paragrafos": [
+        "Que frase sobre você mesmo se repete desde a adolescência?",
+        "Que papel você costuma ocupar nos grupos?",
+        "O que você aprendeu a esconder para ter lugar?"
+      ]
+    },
+    {
+      "tipo": "item",
+      "num": "03",
+      "titulo": "Sobre o Excesso",
+      "paragrafos": [
+        "O que você faz quando a emoção transborda?",
+        "Que situação dispara sempre a mesma reação?",
+        "Depois que a emoção baixa, o que você costuma sentir?"
+      ]
+    },
+    {
+      "tipo": "item",
+      "num": "04",
+      "titulo": "Sobre o que está preservado",
+      "paragrafos": [
+        "Em que momentos você se sente mais você?",
+        "O que continua funcionando em você, mesmo nos dias difíceis?",
+        "Como você age quando não precisa se defender?"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "paragrafos": [
+        "Se quiser, comece pelas perguntas do **preservado**.",
+        "Se alguma pesar, ela pode esperar uma conversa."
+      ]
+    },
+    {
+      "tipo": "fecho",
+      "aforismo": "Algumas perguntas se respondem melhor *acompanhado*.",
+      "cta": "Agende sua primeira conversa"
+    }
+  ]
+}

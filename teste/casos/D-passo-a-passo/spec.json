@@ -1,0 +1,32 @@
+{
+  "quadro": "Origem | Formato | Excesso",
+  "tipo_carrossel": "passo a passo",
+  "capas_alternativas": [
+    "Como reconhecer um *padrão* no momento em que ele aparece",
+    "Prometer mudar cansa. *Observar* ensina."
+  ],
+  "slides": [
+    {"tipo": "capa", "titulo": "4 passos para *perceber* um padrão que se repete"},
+    {"tipo": "texto", "paragrafos": [
+      "Quando a mesma reação volta, o mais comum é prometer que da próxima vez será diferente.",
+      "A **promessa** depende de força de vontade, e o padrão costuma chegar antes dela."
+    ]},
+    {"tipo": "item", "num": "1", "titulo": "Anote quando a reação aparece", "paragrafos": [
+      "O dia e a situação, sem julgar. Depois de algumas semanas, o que parecia acaso pode mostrar um **desenho**."
+    ]},
+    {"tipo": "item", "num": "2", "titulo": "Repare no que veio logo antes", "paragrafos": [
+      "Uma frase ou um tom de voz pode bastar. Quase sempre existe um **gatilho** pequeno que passa despercebido."
+    ]},
+    {"tipo": "item", "num": "3", "titulo": "Pergunte desde quando é assim", "paragrafos": [
+      "Essa reação é recente ou acompanha você há muito tempo? A resposta, seja qual for, ajuda a olhar para a **origem**."
+    ]},
+    {"tipo": "item", "num": "4", "titulo": "Observe o que a reação protege", "paragrafos": [
+      "Muitas reações nasceram para proteger alguma coisa. Perguntar o que esta protege é um jeito de olhar sem se **acusar**."
+    ]},
+    {"tipo": "texto", "paragrafos": [
+      "A reação pode continuar aparecendo por um tempo. Com as anotações, ela passa a ter dia, gatilho e história, e isso dá material para olhar de perto.",
+      "Se olhar para isso pesar, leve para a **conversa**. Ninguém precisa fazer isso sem apoio."
+    ]},
+    {"tipo": "fecho", "aforismo": "Antes de mudar um padrão, é preciso *reconhecê-lo*.", "cta": "Agende sua primeira conversa"}
+  ]
+}

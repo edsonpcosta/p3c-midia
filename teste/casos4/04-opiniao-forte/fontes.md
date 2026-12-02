@@ -1,0 +1,5 @@
+- Material de estudo: "Quando o sintoma vira identidade", versão 1, 02/12/2026 (D:\CRIAÇÕES CLAUDE\ESTUDOS P3C). Referências conferidas no Crossref pelo próprio material.
+- Estroff, S. E. (1989). Self, identity, and subjective experiences of schizophrenia: In search of the subject. Schizophrenia Bulletin, 15(2), 189–196. https://doi.org/10.1093/schbul/15.2.189 (distinção "eu tenho" × "eu sou")
+- Yanos, P. T., DeLuca, J. S., Roe, D., & Lysaker, P. H. (2020). The impact of illness identity on recovery from severe mental illness: A review of the evidence. Psychiatry Research, 288, 112950. https://doi.org/10.1016/j.psychres.2020.112950 (revisão de 111 estudos; evidência forte para autoestigma × autoestima e esperança; desenho em boa parte transversal: associação, não causa)
+- Leitura P3C: ontologia do "estar" contra a tirania do verbo "ser" (livro P3C, 2ª revisão, item 8.2).
+- Cuidado aplicado: frase segura do material ("tende a perder esperança e autoestima"), sem dizer que o rótulo causa a piora e sem sugerir abandono de diagnóstico ou tratamento.

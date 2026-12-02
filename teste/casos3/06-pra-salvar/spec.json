@@ -1,0 +1,63 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "pra salvar",
+ "capas_alternativas": [
+  "Salve para o próximo momento *difícil*",
+  "Entre o fato e a reação, uma *pergunta*"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "9 perguntas para fazer *antes* de reagir"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Uma reação automática acontece em segundos.",
+    "Estas perguntas criam um **intervalo** entre o fato e a resposta."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "01",
+   "titulo": "Antes",
+   "paragrafos": [
+    "O que eu estou sentindo agora, com nome?",
+    "Essa situação lembra alguma outra?",
+    "O que eu quero proteger aqui?"
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "02",
+   "titulo": "Durante",
+   "paragrafos": [
+    "Estou respondendo ao que foi dito ou ao tom?",
+    "Meu corpo está pedindo pausa?",
+    "Dá para continuar esta conversa amanhã?"
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "03",
+   "titulo": "Depois",
+   "paragrafos": [
+    "O que eu faria diferente, sem me culpar?",
+    "Que parte da reação veio de antes desta cena?",
+    "Com quem eu posso conversar sobre isso?"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Escolha uma pergunta por vez.",
+    "Se alguma pesar demais, ela pode esperar uma **conversa**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "Perguntar antes de reagir abre espaço para *escolher*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}

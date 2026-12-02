@@ -1,0 +1,14 @@
+{
+  "quadro": "Origem | Formato | Excesso",
+  "tipo_carrossel": "storytelling",
+  "capas_alternativas": ["Eu saí da faculdade no 4º ano. A *pergunta* ficou.", "O que o consultório me mostrou antes de qualquer *teoria*"],
+  "slides": [
+    {"tipo": "capa", "titulo": "Duas décadas para dar *nome* ao que eu via no consultório"},
+    {"tipo": "texto", "paragrafos": ["A ideia que virou a P3C nasceu antes da faculdade.", "[CONFERIR] Qual era a **pergunta** que eu carregava naquela época, em uma frase minha."]},
+    {"tipo": "texto", "paragrafos": ["Cursei Psicologia até o 4º ano e não concluí.", "[CONFERIR] O que aconteceu e o que eu senti quando **parei**."]},
+    {"tipo": "texto", "paragrafos": ["[FALTA FATO] O momento exato em que a tese ganhou forma, e o que eu fiz com ela.", "Este slide é a **virada** da história e só pode ter fatos reais."]},
+    {"tipo": "texto", "paragrafos": ["Hoje são cerca de duas décadas de prática clínica e quatro livros publicados.", "A tese virou um **método** com nome próprio, a Psicologia das Três Camadas."]},
+    {"tipo": "texto", "paragrafos": ["A lição que eu carrego tem nome. Repetição tem história.", "O que se repete numa vida costuma ter começado muito antes de ser **percebido**."]},
+    {"tipo": "fecho", "aforismo": "Toda repetição guarda uma *história*.", "cta": "Agende sua primeira conversa"}
+  ]
+}

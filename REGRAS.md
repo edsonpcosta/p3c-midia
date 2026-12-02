@@ -1,26 +1,33 @@
 # Fábrica de carrosséis P3C · regras de produção
 
-Aprovado por Edson Costa em 26/11/2026. Nada aqui muda sem a aprovação dele.
+Versão 2, aprovada por Edson Costa em 02/12/2026 (substitui a de 26/11/2026). Nada aqui muda sem a aprovação dele.
 
-## 1. Calendário
+## 0. Objetivo e diretriz
 
-| Dia da postagem | Quadro | Ponto de partida | Leitura P3C |
-|---|---|---|---|
-| Terça | Termômetro Emocional | Pesquisa ou dado recente sobre comportamento e saúde emocional | Indireta, por associação |
-| Quinta | Reflexões do Nosso Tempo | Evento ou escândalo relevante da semana | Indireta, por associação |
-| Sábado | Leitura P3C | Um padrão que apareceu na semana | Direta: Origem → Formato → Excesso |
+- Cada post fortalece o conceito e a tese da P3C e constrói autoridade para a marca.
+- A fala agora tem foco em alcançar novos pacientes: o tema parte de uma dor real que leva alguém a procurar ajuda, a pessoa se reconhece no texto e o post termina no convite "Agende sua primeira conversa".
+- Temas com pesquisa: a ciência é lida pela lente Origem, Formato e Excesso, mostrando que a P3C explica o que a pesquisa encontra.
+- Temas sem dado científico: reforçam diretamente os conceitos da P3C (as três camadas, Formato de Funcionamento, Hipótese Clínica Estrutural Revisável).
+- Dois limites fixos, que protegem a autoridade da P3C diante da crítica:
+  1. O que é da literatura e o que é leitura P3C ficam sempre separados. Nunca dizer que um estudo prova a P3C quando ele não prova; a fonte precisa bater com o que o post diz.
+  2. Sem promessa de resultado e sem leitura de pessoa real.
 
-- A tarefa roda na véspera (segunda, quarta e sexta, à tarde) e deixa o post como RASCUNHO no Metricool para as 09:00 do dia seguinte.
-- Segunda, quarta e sexta são os dias de postagem do próprio Edson; a fábrica não posta nesses dias.
-- Nada é publicado sem o OK do Edson. Ele aprova no Metricool.
-- Indireta = os conceitos da P3C guiam a análise, mas o tripé não precisa ser nomeado. Termos como padrão, estrutura, origem e camada são bem-vindos.
-- Direta = um slide de camada para Origem, um para Formato e um para Excesso (tipo "camada" no render).
+## 1. Calendário e rodízio
+
+- Posts na terça, quinta e sábado, às 09:00 (America/Sao_Paulo), no Instagram e no TikTok.
+- Segunda, quarta e sexta ficam para as postagens do próprio Edson.
+- Os 9 estilos seguem em rodízio, nesta ordem, sem fim: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Estudo de caso · 6 Pra salvar · 7 Notícia · 8 Vitrine · 9 Isso contra aquilo.
+- O próximo estilo da vez fica registrado em `rodizio.md`. Atualizar a cada post publicado.
+- Se houver em "1 - PRONTOS PARA POSTAR" um carrossel do estilo da vez, ele é usado antes de criar um novo.
+- Rodapé de todos os slides: "Origem | Formato | Excesso". Os quadros antigos (Termômetro, Reflexões, Leitura P3C) não existem mais.
 
 ## 2. Pesquisa
 
-- Busca na web da semana corrente (últimos 7 dias). Fontes: veículos jornalísticos reconhecidos, universidades, institutos de pesquisa e órgãos oficiais.
-- Conferir o dado em pelo menos duas fontes ou na fonte primária. Na dúvida, não usar.
-- Guardar no `fontes.md` do post: título, veículo, data e URL.
+- Sempre que houver pesquisa ou fundamentação: usar juntas as skills paper-lookup (literatura internacional, buscas em inglês), p3c-pesquisa-br (literatura brasileira, buscas em português), citation-management (conferir cada referência, APA 7) e scientific-critical-thinking (força da evidência, associação versus causa).
+- Nunca colocar dados de pacientes nas buscas.
+- Fontes: periódicos científicos, universidades, institutos de pesquisa, órgãos oficiais e veículos jornalísticos reconhecidos. Conferir o dado na fonte primária ou em duas fontes. Na dúvida, não usar.
+- Notícia: vale fato da semana ou estudo publicado nos últimos 12 meses.
+- Guardar no `fontes.md` do post: referência completa, data, link, tipo de estudo e força da evidência, e a leitura P3C separada.
 - Não repetir tema de `temas_usados.md` das últimas 8 semanas.
 
 ## 3. Regras éticas (fixas)
@@ -29,65 +36,70 @@ Aprovado por Edson Costa em 26/11/2026. Nada aqui muda sem a aprovação dele.
 2. Pessoas comuns nunca são citadas pelo nome. Figuras públicas aparecem só no fato noticiado.
 3. Ficam de fora: suicídio, detalhes de violência, casos com menores, tragédias em curso e disputa político-partidária.
 4. A P3C não toma lado no escândalo. Ela lê o padrão humano por trás.
-5. Sem evento que passe no filtro, a quinta vira tema atemporal do mesmo quadro.
+5. A P3C não ocupa o lugar de órgãos oficiais nem de serviços de crise: as legendas não trazem a linha do CVV. Se um dia for útil, o trabalho do CVV pode virar um conteúdo próprio, apresentando o serviço.
 
-Nunca usar: "cura", promessa de resultado, "você é…" como rótulo, "psicólogo" para o Edson, gatilhos de escassez ou urgência, nome ou depoimento de paciente.
+Nunca usar: "cura", promessa de resultado, "você é…" como rótulo, "psicólogo" para o Edson (ele é terapeuta), gatilhos de escassez ou urgência, nome ou depoimento de paciente.
 
-## 4. Direitos autorais
+## 4. Imagens e direitos autorais
 
 - Proibido: print ou foto da matéria, foto da reportagem ou logo do veículo.
-- O slide "recorte" traz a manchete reescrita com palavras próprias, ou uma citação de no máximo uma linha (menos de 15 palavras) entre aspas, mais veículo e data.
-- O link da matéria vai na legenda.
-- Imagens: só elementos gráficos próprios da marca.
+- O slide "recorte" é um recorte de jornal RECRIADO: manchete reescrita com palavras próprias, ou uma citação de no máximo uma linha (menos de 15 palavras) entre aspas, mais veículo e data como crédito. O link vai na legenda.
+- Imagens permitidas (aprovado em 30/11/2026): elementos gráficos próprios da marca; fotos da Unsplash com licença livre (nunca Unsplash+); fotos enviadas pelo Edson.
+- Fotos da Unsplash: nada de rosto em sofrimento, crise, choro, hospital, remédio ou violência; preferir objetos, mãos, cenas e ambientes. Crédito na legenda ("Foto: Nome / Unsplash") e registro em fontes.md.
 
 ## 5. Voz e texto
 
 Ler `contexto/product-marketing.md` antes de escrever.
 
 - Autoridade acessível; direta e aforística; cuidadosa; parceria (o paciente constrói, o terapeuta acompanha).
-- Todo texto (slides, legenda, recorte) passa pela skill **humanizer**. Se a skill não estiver disponível, aplicar à mão o checklist abaixo.
+- Todo texto passa pela skill humanizer ou, sem ela, pelo checklist:
+  - sem "não é X, é Y" / "não porque X, mas porque Y";
+  - sem listas de negação; sem travessão;
+  - no máximo uma trinca por peça;
+  - sem pergunta respondida por si mesma e sem revelação com dois-pontos;
+  - perguntas não pressupõem a resposta;
+  - sem frases feitas e sem emoji como marcador;
+  - uma palavra em destaque por slide.
 
-Checklist anti-IA:
-- Sem "não é X, é Y" / "não porque X, mas porque Y". Dizer Y direto.
-- Sem listas de negação ("sem X, sem Y, sem Z").
-- Sem travessão (—). Usar ponto ou vírgula.
-- No máximo uma trinca por peça.
-- Sem pergunta respondida por si mesma ("O resultado? …") e sem revelação com dois-pontos.
-- Sem frases feitas ("descubra o poder", "vamos juntos", "leia de novo", "concorda?").
-- Sem emoji como marcador; no máximo um emoji na legenda, se natural.
-- Frases curtas, mas com parágrafos normais, sem uma frase por linha o texto inteiro.
-- Palavras concretas no lugar de abstrações infladas.
+## 6. Estrutura e visual
 
-## 6. Estrutura do carrossel
-
-- De 6 a 8 slides. 1 capa (gancho), desenvolvimento e 1 fecho com aforismo, CTA e logo.
-- Capa: até 12 palavras e um *destaque*.
-- Slides internos: até 45 palavras cada.
-- CTA padrão: "Agende sua primeira conversa". O "link na bio" fica na legenda.
-- Terça: usar o slide "dado" com a fonte.
-- Quinta: usar o slide "recorte".
-- Sábado: 3 slides "camada".
-- Gerar com `python3 modelo/render.py posts/<pasta>/spec.json`. Se aparecer AVISO de transbordo, encurtar o texto e gerar de novo.
-- Olhar cada PNG antes de enviar.
+- Os 9 estilos têm linguagem visual própria, aprovada em 01/12/2026, em `teste/estilos_v3.py`. Exemplos aprovados em `teste/casos3/` e `teste/casos4/`.
+- Gerar com `CASOS=<pasta> python3 teste/estilos_v3.py <filtro>`.
+- De 6 a 8 slides: capa (gancho, até 12 palavras, um destaque), desenvolvimento (até 45 palavras por slide) e fecho com aforismo, "Agende sua primeira conversa" e logo.
+- O spec traz `tipo_carrossel` e `capas_alternativas`.
 
 ## 7. Legenda
 
 - De 3 a 5 parágrafos curtos; primeira linha forte.
-- Para pesquisa e evento: "Fonte: veículo, data" e o link.
+- Para pesquisa e notícia: "Fonte: autor ou veículo, data" e o link.
 - Fecho: "Agende sua primeira conversa pelo link na bio."
 - Hashtags: de 5 a 8, sempre #psicologiadastrescamadas.
 
-## 8. Publicação (Metricool)
+## 8. Travas antes de publicar (todas obrigatórias)
 
-- blogId 7399564 · timezone America/Sao_Paulo · rede instagram · instagramData {"type":"POST"}.
-- draft: true (sempre). autoPublish: true (só vale depois que o Edson tirar do rascunho).
-- Horário: 09:00 do dia da postagem (terça, quinta, sábado).
-- media: URLs raw do GitHub: `https://raw.githubusercontent.com/edsonpcosta/p3c-midia/main/posts/<pasta>/01.png` …
-- Conferir se a primeira URL abre (HTTP 200) antes de criar o post.
+1. `python3 teste/avaliar.py <pasta>` passa sem erro.
+2. Toda referência citada foi conferida e existe (citation-management).
+3. As regras éticas da seção 3 foram respeitadas.
+4. Cada slide foi olhado, sem texto cortado ou layout quebrado.
 
-## 9. Registro
+Se qualquer trava falhar, nada vai ao ar: o post fica como rascunho no Metricool (draft: true) e o Edson recebe um aviso dizendo o que falhou.
 
-- Pasta do post: `posts/AAAA-MM-DD-tema-curto/` com spec.json, legenda.txt, fontes.md e os PNGs.
-- Acrescentar uma linha em `temas_usados.md`.
-- Commit e push na main.
-- Avisar o Edson com o tema, o link do rascunho no Metricool e a legenda.
+## 9. Publicação (Metricool)
+
+- blogId 7399564 · timezone America/Sao_Paulo.
+- Publicação automática, sem aprovação prévia: draft: false, autoPublish: true, às 09:00 do dia. Até esse horário o Edson pode apagar ou mudar o post no Metricool.
+- Instagram: instagramData {"type":"POST"}, slides 1080x1350 em PNG.
+- TikTok: versão vertical própria 1080x1920, em JPG (o TikTok recusa PNG), tiktokData com privacyOption PUBLIC_TO_EVERYONE e title igual ao tema.
+- media: URLs raw do GitHub (`https://raw.githubusercontent.com/edsonpcosta/p3c-midia/main/posts/<pasta>/01.png` …). Conferir HTTP 200 antes de agendar.
+
+## 10. Depois de publicar
+
+- Conferir no Metricool se o post saiu nas duas redes (status PUBLISHED) e avisar o Edson com os links.
+- Copiar a pasta do post para "3 - PUBLICADOS" (AAAA-MM-DD - tema). A pasta antiga quem apaga é o Edson.
+- Acrescentar uma linha em `temas_usados.md` e atualizar `rodizio.md`.
+- Commit e push na main, como Edson Costa.
+
+## 11. Vídeos animados (em teste)
+
+- Modelo de teste: `modelo/video_noticia.html` (1080x1920, até 1 minuto, trilha própria sem direitos de terceiros).
+- Ainda não entram na publicação automática. Só são publicados com o OK do Edson.
