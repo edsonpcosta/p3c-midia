@@ -14,8 +14,8 @@ Versão 2, aprovada por Edson Costa em 02/12/2026 (substitui a de 26/11/2026). N
 
 ## 1. Calendário e rodízio
 
-- Posts na terça, quinta e sábado, às 09:00 (America/Sao_Paulo), no Instagram e no TikTok.
-- Segunda, quarta e sexta ficam para as postagens do próprio Edson.
+- Posts de segunda a sábado, às 09:00 (America/Sao_Paulo), no Instagram e no TikTok (aprovado em 02/12/2026). Domingo sem post; a fábrica usa o domingo para preparar a semana.
+- Os vídeos do próprio Edson saem à tarde.
 - Os 9 estilos seguem em rodízio, nesta ordem, sem fim: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Estudo de caso · 6 Pra salvar · 7 Notícia · 8 Vitrine · 9 Isso contra aquilo.
 - O próximo estilo da vez fica registrado em `rodizio.md`. Atualizar a cada post publicado.
 - Se houver em "1 - PRONTOS PARA POSTAR" um carrossel do estilo da vez, ele é usado antes de criar um novo.
@@ -23,7 +23,7 @@ Versão 2, aprovada por Edson Costa em 02/12/2026 (substitui a de 26/11/2026). N
   - 60% atrair: dores que levam alguém a procurar ajuda, lidas pela P3C, para quem ainda não pensa em terapia;
   - 30% gerar confiança: os conceitos da P3C, como o processo funciona, o que a P3C faz de diferente, avaliações do Google sem nomes;
   - 10% convidar: a primeira conversa, para quem já está decidindo.
-  - Em um mês com 13 posts: cerca de 8, 4 e 1. Registrar a categoria de cada post em `rodizio.md`.
+  - Em um mês com cerca de 26 posts: cerca de 16, 7 e 3. Registrar a categoria de cada post em `rodizio.md`.
 - Rodapé de todos os slides: "Origem | Formato | Excesso". Os quadros antigos (Termômetro, Reflexões, Leitura P3C) não existem mais.
 
 ## 2. Pesquisa
@@ -88,19 +88,25 @@ Ler `contexto/product-marketing.md` antes de escrever.
 4. Cada slide foi olhado, sem texto cortado ou layout quebrado.
 5. Slides e legenda passaram pela skill marketing:brand-review contra a voz P3C (seção 5) e as regras éticas: nenhuma promessa sem base, nenhum termo proibido.
 
-Se qualquer trava falhar, nada vai ao ar: o post fica como rascunho no Metricool (draft: true) e o Edson recebe um aviso dizendo o que falhou.
+Se qualquer trava falhar, nada vai ao ar: o post fica como rascunho no Buffer (saveToDraft: true) e o Edson recebe um aviso dizendo o que falhou.
 
-## 9. Publicação (Metricool)
+## 9. Publicação
 
-- blogId 7399564 · timezone America/Sao_Paulo.
-- Publicação automática, sem aprovação prévia: draft: false, autoPublish: true, às 09:00 do dia. Até esse horário o Edson pode apagar ou mudar o post no Metricool.
-- Instagram: instagramData {"type":"POST"}, slides 1080x1350 em PNG.
-- TikTok: versão vertical própria 1080x1920, em JPG (o TikTok recusa PNG), tiktokData com privacyOption PUBLIC_TO_EVERYONE e title igual ao tema.
-- media: URLs raw do GitHub (`https://raw.githubusercontent.com/edsonpcosta/p3c-midia/main/posts/<pasta>/01.png` …). Conferir HTTP 200 antes de agendar.
+Ferramenta principal: **Buffer** (plano gratuito, organização "My organization", id 6b102b26f5294b7fc4364477).
+- Canais: Instagram 6b102c078541f09ecb1d3d94 (conta comercial) · TikTok 6b102d178541f09ecb1d48d4 · YouTube 6b102c308541f09ecb1d3f56.
+- Limite do gratuito: 10 posts agendados por canal ao mesmo tempo, sem teto mensal. A fábrica agenda na véspera, então a fila fica em 1 ou 2.
+- create_post com mode customScheduled, dueAt às 09:00 (-03:00), schedulingType automatic. Instagram: metadata.instagram {"type":"post","shouldShareToFeed":true}, slides PNG 1080x1350 com altText. TikTok: slides em JPG (o TikTok recusa PNG), versão vertical 1080x1920, metadata.tiktok.title igual ao tema.
+- Antes da primeira publicação confirmada de carrossel no TikTok pelo Buffer, acompanhar até o status "sent".
+
+Reserva e métricas: **Metricool** (plano gratuito, blogId 7399564).
+- O gratuito publica no máximo 20 posts por mês, e cada rede conta como um post. Usar só se o Buffer falhar.
+- Fonte das métricas para o relatório mensal (o gratuito guarda 30 dias).
+
+media: URLs raw do GitHub (`https://raw.githubusercontent.com/edsonpcosta/p3c-midia/main/posts/<pasta>/01.png` …). Conferir HTTP 200 antes de agendar.
 
 ## 10. Depois de publicar
 
-- Conferir no Metricool se o post saiu nas duas redes (status PUBLISHED) e avisar o Edson com os links.
+- Conferir no Buffer se o post saiu nas duas redes (status sent) e avisar o Edson com os links.
 - Copiar a pasta do post para "3 - PUBLICADOS" (AAAA-MM-DD - tema). A pasta antiga quem apaga é o Edson.
 - Acrescentar uma linha em `temas_usados.md` e atualizar `rodizio.md`.
 - Commit e push na main, como Edson Costa.
