@@ -4,6 +4,6 @@ Ordem: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Est
 
 Próximo estilo: **1 Passo a passo** (quinta, 03/12/2026)
 
-| Data | Estilo | Tema |
-|---|---|---|
-| 2026-12-02 | 7 Notícia (fora do rodízio, postado a pedido do Edson) | Quando o diagnóstico vira identidade na adolescência |
+| Data | Estilo | Categoria | Tema |
+|---|---|---|---|
+| 2026-12-02 | 7 Notícia (fora do rodízio, postado a pedido do Edson) | Atrair | Quando o diagnóstico vira identidade na adolescência |

@@ -19,6 +19,11 @@ Versão 2, aprovada por Edson Costa em 02/12/2026 (substitui a de 26/11/2026). N
 - Os 9 estilos seguem em rodízio, nesta ordem, sem fim: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Estudo de caso · 6 Pra salvar · 7 Notícia · 8 Vitrine · 9 Isso contra aquilo.
 - O próximo estilo da vez fica registrado em `rodizio.md`. Atualizar a cada post publicado.
 - Se houver em "1 - PRONTOS PARA POSTAR" um carrossel do estilo da vez, ele é usado antes de criar um novo.
+- Divisão dos temas (aprovada em 02/12/2026), contada a cada mês:
+  - 60% atrair: dores que levam alguém a procurar ajuda, lidas pela P3C, para quem ainda não pensa em terapia;
+  - 30% gerar confiança: os conceitos da P3C, como o processo funciona, o que a P3C faz de diferente, avaliações do Google sem nomes;
+  - 10% convidar: a primeira conversa, para quem já está decidindo.
+  - Em um mês com 13 posts: cerca de 8, 4 e 1. Registrar a categoria de cada post em `rodizio.md`.
 - Rodapé de todos os slides: "Origem | Formato | Excesso". Os quadros antigos (Termômetro, Reflexões, Leitura P3C) não existem mais.
 
 ## 2. Pesquisa
