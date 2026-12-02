@@ -1,0 +1,4 @@
+- Material de estudo: "Quando o sintoma vira identidade", versão 1, 02/12/2026 (D:\CRIAÇÕES CLAUDE\ESTUDOS P3C). Referências conferidas no Crossref pelo próprio material.
+- Yemini Gueta, T., Lamash, L., & Stern, A. (2026). Illness identity perception of adolescents with anxiety and mood disorders and its association with social functioning. Frontiers in Public Health, 13, 1713205. https://doi.org/10.3389/fpubh.2025.1713205 (43 adolescentes de 16 a 18 anos; transversal; evidência inicial; destaca o engolfamento)
+- Leitura P3C: Formato como fase em que a autoimagem se estrutura (adolescência e juventude).
+- [CONFERIR] A regra da Notícia pede fato da semana. Este é um estudo de 2026, mas não desta semana. Se preferir, troco por uma matéria jornalística atual sobre o tema.
