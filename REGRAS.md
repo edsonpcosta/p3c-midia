@@ -16,6 +16,7 @@ Versão 2, aprovada por Edson Costa em 02/12/2026 (substitui a de 26/11/2026). N
 
 - Posts de segunda a sábado, às 09:00 (America/Sao_Paulo), no Instagram e no TikTok (aprovado em 02/12/2026). Domingo sem post; a fábrica usa o domingo para preparar a semana.
 - Os vídeos do próprio Edson saem à tarde.
+- Pauta da semana (aprovada em 06/12/2026): todo domingo a fábrica monta a lista dos temas de segunda a sábado e entrega na pasta "CARROSSÉIS/0 - PAUTA DA SEMANA" do computador do Edson, um arquivo por semana (`AAAA-MM-DD a MM-DD.md`). Dias já agendados no Buffer entram com o tema agendado; dias ainda sem carrossel recebem o tema escolhido no domingo, pelas regras desta página. Os temas planejados ficam registrados em `rodizio.md` (coluna Buffer = "planejado") e a rodada diária usa o tema planejado para o dia, salvo se uma trava falhar.
 - Os 9 estilos seguem em rodízio, nesta ordem, sem fim: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Estudo de caso · 6 Pra salvar · 7 Notícia · 8 Vitrine · 9 Isso contra aquilo.
 - O próximo estilo da vez fica registrado em `rodizio.md`. Atualizar a cada post publicado.
 - Se houver em "1 - PRONTOS PARA POSTAR" um carrossel do estilo da vez, ele é usado antes de criar um novo.
