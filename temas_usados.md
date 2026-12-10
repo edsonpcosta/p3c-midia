@@ -13,3 +13,4 @@
 | 2026-12-08 | Isso contra aquilo | Descansar ou anestesiar | - |
 | 2026-12-09 | Opinião forte | Um diagnóstico não define a sua identidade | Ver fontes.md |
 | 2026-12-10 | Isso contra aquilo | Eu sou ou eu estou | Ver fontes.md |
+| 2026-12-11 | Storytelling | A primeira conversa começa pelo que ainda funciona em você | Conceitos P3C (sem estudo citado) |
