@@ -172,6 +172,17 @@ def lista(spec):
 def story(spec):
     sl = spec["slides"]; n = len(sl); out = []
     caps = {2: "Capítulo 1 · A pergunta", 3: "Capítulo 2 · O limite do rótulo", 4: "Capítulo 3 · A escolha", 5: "Capítulo 4 · O método", 6: "A lição"}
+    caps.update({int(k): v for k, v in spec.get("capitulos", {}).items()})
+    who = spec.get("assinatura", "Uma história do consultório · por Edson Costa")
+    if spec.get("sem_foto"):
+        # sem foto do Edson: só elementos gráficos da marca (três camadas)
+        camadas = "".join(
+            f'<path d="M260 {y} L420 {y+80} L260 {y+160} L100 {y+80} Z" fill="{c}"/>'
+            for y, c in ((250, "#082F29"), (180, "#276B48"), (110, "#5BA461")))
+        foto = (f'<div class="ph" style="height:400px;background:linear-gradient(160deg,#EFE9DC,#D9E6D5)"><svg viewBox="0 0 520 520" width="360" height="360">'
+                f'{camadas}</svg></div><span>{html.escape(spec.get("legenda_polar", "Origem · Formato · Excesso"))}</span>')
+    else:
+        foto = '<div class="ph">[CONFERIR] FOTO SUA<br>no consultório, luz natural</div><span>Edson Costa</span>'
     def par(p):
         if p.startswith("[CONFERIR]") or p.startswith("[FALTA FATO]"):
             return f'<p class="conf">{fmt(p)}</p>'
@@ -179,8 +190,8 @@ def story(spec):
     for i, s in enumerate(sl, 1):
         t = s["tipo"]
         if t == "capa":
-            out.append(f'<div class="s stc2"><div class="polar"><div class="fita2"></div><div class="ph">[CONFERIR] FOTO SUA<br>no consultório, luz natural</div><span>Edson Costa</span></div>'
-                       f'<h1>{fmt(s["titulo"])}</h1><div class="who">Uma história do consultório · por Edson Costa</div>{foot(i,n)}</div>')
+            out.append(f'<div class="s stc2"><div class="polar"{' style="top:110px;width:440px"' if spec.get("sem_foto") else ""}><div class="fita2"></div>{foto}</div>'
+                       f'<h1>{fmt(s["titulo"])}</h1><div class="who">{html.escape(who)}</div>{foot(i,n)}</div>')
         elif t == "texto":
             top = 140 + (i - 2) * 150
             out.append(f'<div class="s st">{bar(i,n)}<div class="linha"></div><div class="marco" style="top:{top}px"></div>'

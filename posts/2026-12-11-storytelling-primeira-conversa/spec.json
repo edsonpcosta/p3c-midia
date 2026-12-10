@@ -1,0 +1,39 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "storytelling",
+ "categoria": "Convidar",
+ "tema": "A primeira conversa começa pelo que ainda funciona em você",
+ "sem_foto": true,
+ "legenda_polar": "Origem · Formato · Excesso",
+ "assinatura": "Bastidores do consultório · Edson Costa",
+ "capitulos": {
+  "2": "Capítulo 1 · O que a pessoa traz",
+  "3": "Capítulo 2 · A outra pergunta",
+  "4": "Capítulo 3 · Por onde começar",
+  "5": "Capítulo 4 · O mapa",
+  "6": "Para quem está decidindo"
+ },
+ "capas_alternativas": [
+  "O que eu pergunto na primeira *conversa*",
+  "Antes do que dói, o que ainda *sustenta*"
+ ],
+ "slides": [
+  {"tipo": "capa", "titulo": "A primeira conversa começa pelo que ainda *funciona*"},
+  {"tipo": "texto", "paragrafos": [
+    "Quem marca a primeira conversa costuma chegar com uma lista do que vai mal.",
+    "Faz sentido. Foi isso que trouxe a pessoa até aqui, e merece ser **ouvido**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Junto com o que dói, eu pergunto pelo que ainda se **sustenta**.",
+    "Um vínculo que resiste, uma rotina que segura o dia, um cuidado que a pessoa mantém mesmo cansada."]},
+  {"tipo": "texto", "paragrafos": [
+    "Na P3C, o que está preservado é por onde a reorganização começa.",
+    "É a parte da estrutura que já aguenta peso. A partir dela, dá para olhar o resto com mais **segurança**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Depois, olhamos juntos de onde vem o que pesa hoje.",
+    "Eu trabalho com uma hipótese que se revisa a cada encontro, e o seu ritmo é **respeitado**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Para a primeira conversa, ninguém precisa chegar com tudo organizado.",
+    "Traga o que dói e, se puder, uma coisa que ainda te **segura**. Você constrói o caminho, e eu acompanho."]},
+  {"tipo": "fecho", "aforismo": "O *começo* mora no que ainda funciona em você.", "cta": "Agende sua primeira conversa"}
+ ]
+}
