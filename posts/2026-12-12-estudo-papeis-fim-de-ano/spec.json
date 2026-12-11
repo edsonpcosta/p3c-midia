@@ -1,0 +1,43 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "estudo de caso",
+ "categoria": "Atrair",
+ "tema": "Fim de ano em família: por que velhos papéis voltam nos reencontros",
+ "fonte": "Associação Americana de Psiquiatria, 2025",
+ "fonte_barras": "Associação Americana de Psiquiatria, 2025; Birditt e colegas, 2009",
+ "waffle": 32,
+ "ficha": [
+  ["pessoas", "2.203 adultos", "nos Estados Unidos"],
+  ["calendario", "4 e 5 de novembro de 2025", "período da coleta, pela internet"],
+  ["lupa", "As festas de fim de ano", "o que as pessoas esperavam e o que as preocupava"]
+ ],
+ "barras": [
+  ["Esperavam ver família e amigos", "61%", 61],
+  ["Temiam dinâmicas familiares difíceis", "32%", 32]
+ ],
+ "nota_barras": "Em outro estudo, com 158 famílias, 94% dos pais e filhos adultos relataram alguma **tensão** entre si.",
+ "capas_alternativas": [
+  "A casa dos pais devolve o seu *papel* de antes",
+  "No reencontro de fim de ano, o lugar *antigo* volta"
+ ],
+ "slides": [
+  {"tipo": "capa", "titulo": "Por que velhos *papéis* voltam no reencontro de fim de ano"},
+  {"tipo": "dado", "numero": "32%",
+   "legenda": "dos adultos ouvidos nos Estados Unidos se preocupavam em lidar com dinâmicas familiares **difíceis** nas festas.",
+   "fonte": "Associação Americana de Psiquiatria, 2025"},
+  {"tipo": "texto", "paragrafos": [
+    "Foram ouvidos 2.203 adultos nos Estados Unidos, em 4 e 5 de novembro de 2025.",
+    "A pergunta era sobre o que esperavam e o que temiam nas **festas**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Pela leitura da P3C, o reencontro toca a Origem, a camada onde cada pessoa aprendeu o seu lugar na família.",
+    "Por isso o papel antigo volta tão depressa. Quem cuidava de todos volta a cuidar, e quem se calava volta a se **calar**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Esperavam ver família e amigos, 61%. Temiam dinâmicas familiares difíceis, 32%.",
+    "Em outro estudo, com 158 famílias, 94% dos pais e filhos adultos relataram alguma **tensão** entre si."]},
+  {"tipo": "texto", "paragrafos": [
+    "No próximo encontro, repare em que momento você volta ao lugar de antes.",
+    "Perceber esse movimento dá espaço para escolher como **responder** agora."]},
+  {"tipo": "fecho", "aforismo": "A casa lembra o seu lugar antigo. O de hoje você pode *escolher*.",
+   "cta": "Agende sua primeira conversa", "fonte": "Associação Americana de Psiquiatria, 2025"}
+ ]
+}

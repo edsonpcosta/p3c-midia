@@ -227,29 +227,35 @@ def opiniao(spec):
 # 5 · estudo de caso
 def estudo(spec):
     sl = spec["slides"]; n = len(sl); out = []
-    fonte = "Renata Rivetti e Instituto IDEIA, 2026"
+    fonte = spec.get("fonte", "Renata Rivetti e Instituto IDEIA, 2026")
+    fonte_barras = spec.get("fonte_barras", fonte)
+    kw = int(spec.get("waffle", 34))
+    ficha = spec.get("ficha", [["pessoas", "1.542 adultos", "de todas as regiões do Brasil"],
+                               ["calendario", "2 a 4 de outubro de 2026", "período da coleta"],
+                               ["lupa", "O mês anterior", "período sobre o qual as pessoas responderam"]])
+    barras = spec.get("barras", [["Celular no início e no fim do dia", "≈ 50%", 50],
+                                 ["Perderam sono por causa das telas", "34,2%", 34.2]])
+    nota = spec.get("nota_barras", "Proporção dos participantes")
     def waffle(k, dark=False):
         return "".join(f'<i class="{"on" if j < k else ""}"></i>' for j in range(100))
     for i, s in enumerate(sl, 1):
         t = s["tipo"]
         if t == "capa":
             out.append(f'<div class="s dark capa"><div class="eb">Estudo de caso · pesquisa</div><div style="position:absolute;right:96px;top:140px">{ic("lupa",0)}</div>'
-                       f'<div class="waffle wd" style="width:400px;margin-top:80px">{waffle(34)}</div><h1 style="font-size:84px">{fmt(s["titulo"])}</h1><div class="swipe">Deslize para ler</div>{foot(i,n)}</div>')
+                       f'<div class="waffle wd" style="width:400px;margin-top:80px">{waffle(kw)}</div><h1 style="font-size:84px">{fmt(s["titulo"])}</h1><div class="swipe">Deslize para ler</div>{foot(i,n)}</div>')
         elif t == "dado":
-            out.append(f'<div class="s ec">{bar(i,n)}<div class="lb">O número</div><div class="ecrow" style="margin-top:auto"><div class="waffle" style="margin-top:0">{waffle(34)}</div><div class="ecbig">{html.escape(s["numero"])}</div></div>'
+            out.append(f'<div class="s ec">{bar(i,n)}<div class="lb">O número</div><div class="ecrow" style="margin-top:auto"><div class="waffle" style="margin-top:0">{waffle(kw)}</div><div class="ecbig">{html.escape(s["numero"])}</div></div>'
                        f'<div class="ecleg">{fmt(s["legenda"])}</div><div class="ecsrc">Fonte: {html.escape(s["fonte"])}</div><div style="margin-top:auto"></div>{foot(i,n)}</div>')
         elif t == "texto" and i == 3:
-            out.append(f'<div class="s ec">{bar(i,n)}<div class="lb">Quem foi ouvido</div><div class="ficha">'
-                       f'<div>{ic("pessoas",70)}<span>1.542 adultos<small>de todas as regiões do Brasil</small></span></div>'
-                       f'<div>{ic("calendario",70)}<span>2 a 4 de outubro de 2026<small>período da coleta</small></span></div>'
-                       f'<div>{ic("lupa",70)}<span>O mês anterior<small>período sobre o qual as pessoas responderam</small></span></div>'
-                       f'</div><div class="ecsrc">Fonte: {fonte}</div><div style="margin-top:auto"></div>{foot(i,n)}</div>')
+            linhas = "".join(f'<div>{ic(a,70)}<span>{html.escape(b)}<small>{html.escape(c)}</small></span></div>' for a, b, c in ficha)
+            out.append(f'<div class="s ec">{bar(i,n)}<div class="lb">Quem foi ouvido</div><div class="ficha">{linhas}'
+                       f'</div><div class="ecsrc">Fonte: {html.escape(fonte)}</div><div style="margin-top:auto"></div>{foot(i,n)}</div>')
         elif t == "texto" and i == 5:
-            out.append(f'<div class="s ec">{bar(i,n)}<div class="lb">Lado a lado</div><div class="barras">'
-                       f'<div class="barra"><div class="rot"><span>Celular no início e no fim do dia</span><span>≈ 50%</span></div><div class="trilho"><div class="ench" style="width:50%"></div></div></div>'
-                       f'<div class="barra b2"><div class="rot"><span>Perderam sono por causa das telas</span><span>34,2%</span></div><div class="trilho"><div class="ench" style="width:34.2%"></div></div></div>'
-                       f'<div class="ecleg" style="margin-top:10px">Proporção dos participantes</div>'
-                       f'</div><div class="ecsrc">Fonte: {fonte}</div><div style="margin-top:auto"></div>{foot(i,n)}</div>')
+            bs = "".join(f'<div class="barra{" b2" if k else ""}"><div class="rot"><span>{html.escape(a)}</span><span>{html.escape(b)}</span></div><div class="trilho"><div class="ench" style="width:{c}%"></div></div></div>'
+                         for k, (a, b, c) in enumerate(barras))
+            out.append(f'<div class="s ec">{bar(i,n)}<div class="lb">Lado a lado</div><div class="barras">{bs}'
+                       f'<div class="ecleg" style="margin-top:10px">{fmt(nota)}</div>'
+                       f'</div><div class="ecsrc">Fonte: {html.escape(fonte_barras)}</div><div style="margin-top:auto"></div>{foot(i,n)}</div>')
         elif t == "texto":
             icn = "olho" if i == 4 else "onda"
             out.append(f'<div class="s ec ectx">{bar(i,n)}<div class="lb">{"A leitura P3C" if i == 4 else "Para observar em você"}</div><div class="ico">{ic(icn,66)}</div>{ps(s["paragrafos"])}<div style="margin-top:auto"></div>{foot(i,n)}</div>')
