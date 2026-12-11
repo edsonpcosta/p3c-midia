@@ -14,3 +14,4 @@
 | 2026-12-09 | Opinião forte | Um diagnóstico não define a sua identidade | Ver fontes.md |
 | 2026-12-10 | Isso contra aquilo | Eu sou ou eu estou | Ver fontes.md |
 | 2026-12-11 | Storytelling | A primeira conversa começa pelo que ainda funciona em você | Conceitos P3C (sem estudo citado) |
+| 2026-12-12 | Estudo de caso | Fim de ano em família: por que velhos papéis voltam nos reencontros | American Psychiatric Association, Healthy Minds Poll (18/11/2025); Birditt et al. (2009), Psychology and Aging |
