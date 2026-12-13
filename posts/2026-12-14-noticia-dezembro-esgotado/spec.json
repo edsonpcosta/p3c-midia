@@ -1,0 +1,35 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "notícia",
+ "categoria": "Atrair",
+ "tema": "Dezembro esgotado: quando o corpo cobra o ano inteiro",
+ "edicao": "14 dez 2026",
+ "palavra_fundo": "Dezembro",
+ "selo_recorte": "Dado oficial",
+ "subtitulo": "Um dado oficial de 2026, lido pela P3C",
+ "chamadas": {
+  "3": "O que os números mostram",
+  "4": "O padrão por trás",
+  "5": "No seu dia a dia"
+ },
+ "capas_alternativas": [
+  "546 mil benefícios por saúde mental em um só *ano*",
+  "Dezembro mostra a conta do ano *inteiro*"
+ ],
+ "slides": [
+  {"tipo": "capa", "titulo": "Quando o corpo cobra em dezembro o ano *inteiro*"},
+  {"tipo": "recorte", "veiculo": "Ministério da Previdência Social", "data": "28 jan 2026",
+   "manchete": "Benefícios por transtornos mentais passam de 546 mil em 2025, alta de 15,66% sobre 2024"},
+  {"tipo": "texto", "paragrafos": [
+    "Em 2025, a Previdência concedeu 546.254 benefícios por incapacidade temporária ligados a transtornos mentais e comportamentais.",
+    "Foram 15,66% a mais que em 2024. O dado soma o ano inteiro e não separa o mês de **dezembro**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Pela leitura da P3C, esse peso aparece como Excesso, o transbordamento do que foi segurado por meses.",
+    "Por baixo dele costuma haver um Formato que só se permite parar quando já não há outra **saída**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Em dezembro, prazos e festas se somam ao que ficou guardado, e o cansaço fica mais visível.",
+    "Vale reparar quando foi a última vez que você parou antes de chegar ao **limite**."]},
+  {"tipo": "fecho", "aforismo": "O cansaço de dezembro conta a história do ano *inteiro*.",
+   "cta": "Agende sua primeira conversa"}
+ ]
+}
