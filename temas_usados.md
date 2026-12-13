@@ -15,3 +15,4 @@
 | 2026-12-10 | Isso contra aquilo | Eu sou ou eu estou | Ver fontes.md |
 | 2026-12-11 | Storytelling | A primeira conversa começa pelo que ainda funciona em você | Conceitos P3C (sem estudo citado) |
 | 2026-12-12 | Estudo de caso | Fim de ano em família: por que velhos papéis voltam nos reencontros | American Psychiatric Association, Healthy Minds Poll (18/11/2025); Birditt et al. (2009), Psychology and Aging |
+| 2026-12-14 | Notícia | Dezembro esgotado: quando o corpo cobra o ano inteiro | Ministério da Previdência Social (28/01/2026); Radioagência Nacional/EBC (20/10/2026) |
