@@ -78,6 +78,8 @@ CSS = v2.CSS + v2.EXTRA_DARK + """
 .vt .aspas{font-family:L;font-size:260px;line-height:.6;color:#C9A96E;margin-top:160px}
 .vt .lin{font-size:40px;font-weight:600;border:2px solid rgba(201,169,110,.6);border-radius:16px;padding:28px 36px;margin-top:24px;width:100%}
 .vt .eb{color:#C9A96E}
+.vt b{color:#C9A96E}
+.vt p em{color:#C9A96E}
 /* 9 isso contra aquilo · diagonal */
 .sp:not(.spc) .m.v{clip-path:polygon(0 0,100% 0,100% 88%,0 100%)}
 .sp:not(.spc) .m.n{margin-top:-80px;padding-top:150px;height:calc(50% + 80px)}
@@ -310,21 +312,32 @@ def noticia(spec):
 # 8 · vitrine
 def vitrine(spec):
     sl = spec["slides"]; n = len(sl); out = []
+    # "objeto" troca o conteúdo da capa simulada (padrão: o livro da Inveja); "sem_foto" tira a nota de simulação
+    ob = spec.get("objeto", {})
+    selo = html.escape(ob.get("selo", "P3C · Edson Costa"))
+    tit = html.escape(ob.get("titulo", "Inveja"))
+    sub = html.escape(ob.get("sub", "o Inimigo Silencioso"))
+    au = html.escape(ob.get("au", "Edson Costa"))
+    eb = html.escape(spec.get("eyebrow", "Vitrine · lançamento"))
     def book(lado=False):
-        return (f'<div class="book{" lado" if lado else ""}"><div class="cv"><small>P3C · Edson Costa</small><h3>Inveja<em>o Inimigo Silencioso</em></h3>'
-                f'<div class="au">Edson Costa</div></div><div class="pg"></div></div>')
-    nota = '<div class="nota">Simulação do livro · trocar pela foto real da capa</div>'
+        return (f'<div class="book{" lado" if lado else ""}"><div class="cv"><small>{selo}</small><h3>{tit}<em>{sub}</em></h3>'
+                f'<div class="au">{au}</div></div><div class="pg"></div></div>')
+    nota = "" if spec.get("sem_foto") else '<div class="nota">Simulação do livro · trocar pela foto real da capa</div>'
     for i, s in enumerate(sl, 1):
         t = s["tipo"]
         if t == "capa":
-            out.append(f'<div class="s vt"><div class="eb">Vitrine · lançamento</div>{book()}<h1 style="margin-top:70px;font-size:88px">{fmt(s["titulo"])}</h1>{nota}<div style="margin-top:auto;height:90px"></div>{foot(i,n)}</div>')
+            out.append(f'<div class="s vt"><div class="eb">{eb}</div>{book()}<h1 style="margin-top:70px;font-size:88px">{fmt(s["titulo"])}</h1>{nota}<div style="margin-top:auto;height:90px"></div>{foot(i,n)}</div>')
         elif t == "livro":
             out.append(f'<div class="s vt">{book(s.get("angulo") == "lado")}<div class="cap">{html.escape(s["legenda"])}{nota}</div>{foot(i,n)}</div>')
         elif t == "citacao":
             out.append(f'<div class="s vt"><div class="aspas">“</div><div class="q">{fmt(s["texto"])}</div><div class="cap" style="margin-top:0">{html.escape(s["legenda"])}</div>{foot(i,n)}</div>')
         elif t == "info":
             lin = "".join(f'<div class="lin">{fmt(x)}</div>' for x in s["linhas"])
-            out.append(f'<div class="s vt"><div style="margin-top:auto">{ic("livro",120,"#C9A96E",1.4)}</div><h1 style="margin-top:30px;font-size:96px">{html.escape(s["legenda"])}</h1><div style="margin-top:50px;width:100%">{lin}</div><div style="margin-top:auto;height:110px"></div>{foot(i,n)}</div>')
+            out.append(f'<div class="s vt"><div style="margin-top:auto">{ic(s.get("icone", "livro"),120,"#C9A96E",1.4)}</div><h1 style="margin-top:30px;font-size:96px">{html.escape(s["legenda"])}</h1><div style="margin-top:50px;width:100%">{lin}</div><div style="margin-top:auto;height:110px"></div>{foot(i,n)}</div>')
+        elif t == "texto":
+            pars = "".join(f'<p style="font-size:44px;line-height:1.4;font-weight:500;margin:0 0 34px;color:#F3EEE3">{fmt(x)}</p>' for x in s["paragrafos"])
+            out.append(f'<div class="s vt"><div style="margin-top:auto">{ic(s.get("icone", "lupa"),110,"#C9A96E",1.4)}</div><div class="eb" style="margin-top:30px">{html.escape(s.get("kicker", ""))}</div>'
+                       f'<div style="margin-top:40px;max-width:880px">{pars}</div><div style="margin-top:auto;height:110px"></div>{foot(i,n)}</div>')
         else:
             out.append(fecho(s, i, n))
     return out

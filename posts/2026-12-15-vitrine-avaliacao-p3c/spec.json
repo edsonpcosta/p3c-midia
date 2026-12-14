@@ -1,0 +1,31 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "vitrine",
+ "categoria": "Gerar confiança",
+ "tema": "Avaliação P3C: um mapa da sua estrutura emocional",
+ "sem_foto": true,
+ "eyebrow": "Vitrine · Avaliação P3C",
+ "objeto": {"selo": "P3C · Edson Costa", "titulo": "Avaliação P3C", "sub": "IAD · MRT · devolutiva", "au": "Origem · Formato · Excesso"},
+ "capas_alternativas": [
+  "Antes do acompanhamento, olhar a *estrutura*",
+  "Como funciona a *Avaliação* P3C"
+ ],
+ "slides": [
+  {"tipo": "capa", "titulo": "Um *mapa* da sua estrutura emocional antes de começar"},
+  {"tipo": "info", "legenda": "O que inclui", "icone": "mapa", "linhas": [
+    "**IAD** · Instrumento de Avaliação de Disrupção",
+    "MRT · Medidor de Ritmo Terapêutico",
+    "Devolutiva escrita",
+    "Sessão de devolutiva"]},
+  {"tipo": "texto", "kicker": "Os dois instrumentos", "icone": "lupa", "paragrafos": [
+    "O IAD olha para as disrupções, as falhas que atuaram sobre a sua estrutura emocional.",
+    "O MRT acompanha o ritmo em que o processo pode andar, para que ele seja *respeitado*."]},
+  {"tipo": "texto", "kicker": "A devolutiva", "icone": "folha", "paragrafos": [
+    "O que aparece vira uma Hipótese Clínica Estrutural Revisável, escrita para você.",
+    "Uma leitura de como a sua estrutura se comporta hoje, que pode ser revista, sem *rótulo* de diagnóstico."]},
+  {"tipo": "texto", "kicker": "Para quem", "icone": "seta", "paragrafos": [
+    "Para quem quer entender o próprio padrão antes de decidir por um acompanhamento.",
+    "E para quem já está em processo e quer olhar a estrutura com mais *clareza*."]},
+  {"tipo": "fecho", "aforismo": "Entender a estrutura vem *antes* de reorganizá-la.", "cta": "Agende sua primeira conversa"}
+ ]
+}
