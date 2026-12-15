@@ -23,5 +23,5 @@ Sem foto do Edson. Capa com elemento gráfico da marca (capa de dossiê "Avalia�
 4. Slides olhados um a um: sem texto cortado ou layout quebrado.
 5. marketing:brand-review: voz aprovada. Alerta de conformidade para o Edson: o post divulga um serviço pago com "instrumento de avaliação" e "hipótese clínica"; conferir se a descrição está como ele quer apresentar (o texto evita "avaliação psicológica" e "diagnóstico").
 
-## Pendência
-A pauta deixou a terça "a definir com o Edson" (escolha do produto da Vitrine). Por isso o post ficou como RASCUNHO no Buffer, aguardando a aprovação dele.
+## Aprovação
+A pauta deixou a terça "a definir com o Edson". O post ficou como rascunho e foi aprovado por ele em 15/12; saiu às 13h44 (fora das 09:00 por causa da espera).
