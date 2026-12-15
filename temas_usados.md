@@ -17,3 +17,4 @@
 | 2026-12-12 | Estudo de caso | Fim de ano em família: por que velhos papéis voltam nos reencontros | American Psychiatric Association, Healthy Minds Poll (18/11/2025); Birditt et al. (2009), Psychology and Aging |
 | 2026-12-14 | Notícia | Dezembro esgotado: quando o corpo cobra o ano inteiro | Ministério da Previdência Social (28/01/2026); Radioagência Nacional/EBC (20/10/2026) |
 | 2026-12-15 | Vitrine | Avaliação P3C: um mapa da sua estrutura emocional | Conceitos e serviços P3C (contexto/product-marketing.md) |
+| 2026-12-16 | Passo a passo | Dizer não sem culpa: como sair do automático de agradar | Conceitos P3C (sem estudo citado) |
