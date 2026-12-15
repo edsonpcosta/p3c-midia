@@ -1,0 +1,67 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "passo a passo",
+ "fantasma": "não",
+ "risco": "“Claro, pode deixar comigo!”",
+ "capas_alternativas": [
+  "Quando o *sim* sai antes de você pensar",
+  "Dizer não sem medo de perder o *lugar*"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "4 passos para dizer *não* sem carregar a culpa depois"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "O pedido chega e o sim já saiu, antes de você conferir se tem tempo ou vontade.",
+    "Agradar no **automático** evita o desconforto da hora e deixa o cansaço para depois."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "1",
+   "titulo": "Peça um tempo antes de responder",
+   "paragrafos": [
+    "Um “deixa eu ver e te falo” já tira o sim do automático. A resposta pode esperar alguns **minutos**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "2",
+   "titulo": "Repare no que a culpa anuncia",
+   "paragrafos": [
+    "A culpa costuma avisar que a outra pessoa vai se afastar. Vale conferir quantas vezes essa **previsão** se confirmou de verdade."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "3",
+   "titulo": "Diga não com poucas palavras",
+   "paragrafos": [
+    "Uma razão curta basta. Justificar demais transforma a recusa em pedido de **permissão**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "4",
+   "titulo": "Pergunte desde quando agradar é regra",
+   "paragrafos": [
+    "Para muita gente, agradar virou cedo a forma de garantir um lugar nos vínculos. Essa regra antiga ainda pode estar decidindo as suas **respostas**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "A culpa pode aparecer mesmo quando a recusa foi justa.",
+    "Se ela vem toda vez, com qualquer pessoa, vale olhar o **padrão** que a sustenta."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "Uma recusa dita com calma também cuida do *vínculo*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}

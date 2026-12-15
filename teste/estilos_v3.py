@@ -134,14 +134,14 @@ def passo(spec):
     for i, s in enumerate(sl, 1):
         t = s["tipo"]
         if t == "capa":
-            out.append(f'<div class="s bpc">{gw("calma","right:-40px;top:120px;font-size:330px;color:rgba(159,211,166,.10)")}<div class="eb">Passo a passo · 4 passos</div>'
+            out.append(f'<div class="s bpc">{gw(spec.get("fantasma","calma"),"right:-40px;top:120px;font-size:330px;color:rgba(159,211,166,.10)")}<div class="eb">Passo a passo · 4 passos</div>'
                        f'<h1>{fmt(s["titulo"])}</h1><div class="swipe">Deslize para ler</div>{foot(i,n)}</div>')
         elif t == "item":
             k = int(s["num"])
             out.append(f'<div class="s bp pt">{bar(i,n)}<div class="num">0{k}</div>{trk(k)}<div class="pcirc" style="width:170px;height:170px;margin-top:auto">{ic(icons[k-1],90,"#9FD3A6",1.6)}</div>'
                        f'<div class="ptag" style="margin-top:44px">Passo {k} de 4</div><h2>{fmt(s["titulo"])}</h2>{ps(s["paragrafos"])}<div style="height:170px"></div>{trilha(i,n)}{foot(i,n)}</div>')
         elif t == "texto" and i == 2:
-            out.append(f'<div class="s bp pt">{bar(i,n)}<div class="risco"><small>A reação de sempre</small><s>“Mas eu só fiz o que pediram!”</s></div>'
+            out.append(f'<div class="s bp pt">{bar(i,n)}<div class="risco"><small>A reação de sempre</small><s>{html.escape(spec.get("risco","“Mas eu só fiz o que pediram!”"))}</s></div>'
                        f'<div style="margin-top:60px">{ps(s["paragrafos"])}</div><div style="height:170px"></div>{trilha(i,n)}{foot(i,n)}</div>')
         elif t == "texto":
             out.append(f'<div class="s bp pt">{bar(i,n)}{trk(4)}<div class="ptag" style="margin-top:auto">Depois dos 4 passos</div><div style="margin-top:30px">{ps(s["paragrafos"])}</div><div style="height:170px"></div>{trilha(i,n)}{foot(i,n)}</div>')
