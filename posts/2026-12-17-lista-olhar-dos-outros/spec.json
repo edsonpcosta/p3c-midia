@@ -1,0 +1,59 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "lista",
+ "capas_alternativas": [
+  "Quando o elogio de fora vira *régua*",
+  "Quem decide quanto o seu ano *valeu*?"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "5 sinais de que você se mede pelo *olhar* dos outros"
+  },
+  {
+   "tipo": "item",
+   "num": "1",
+   "titulo": "A foto só vale depois das curtidas",
+   "paragrafos": [
+    "Você posta e volta várias vezes para conferir quem viu. Um número baixo pesa no humor do dia, como se dissesse algo sobre o seu **valor**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "2",
+   "titulo": "A opinião alheia chega antes da sua",
+   "paragrafos": [
+    "Diante de uma escolha simples, a primeira pergunta é o que vão achar. A própria vontade fica para depois, quando sobra **espaço**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "3",
+   "titulo": "Um elogio alivia por pouco tempo",
+   "paragrafos": [
+    "A aprovação acalma, e logo a dúvida volta pedindo mais. Quando a segurança vem de fora, ela precisa de **reposição** constante."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "4",
+   "titulo": "A retrospectiva dos outros parece maior",
+   "paragrafos": [
+    "Em dezembro, o ano alheio aparece editado. O seu chega inteiro, com as partes difíceis. Assim, o ano vivido encolhe diante do ano **mostrado**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "5",
+   "titulo": "Uma crítica pesa mais que dez elogios",
+   "paragrafos": [
+    "Um comentário atravessado ocupa a cabeça por dias. Essa régua costuma ter história, formada quando a imagem de si ainda dependia muito do **olhar** alheio."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "Uma régua emprestada mede tudo, menos o que você *sente*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}
