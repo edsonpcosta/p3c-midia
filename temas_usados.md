@@ -18,3 +18,4 @@
 | 2026-12-14 | Notícia | Dezembro esgotado: quando o corpo cobra o ano inteiro | Ministério da Previdência Social (28/01/2026); Radioagência Nacional/EBC (20/10/2026) |
 | 2026-12-15 | Vitrine | Avaliação P3C: um mapa da sua estrutura emocional | Conceitos e serviços P3C (contexto/product-marketing.md) |
 | 2026-12-16 | Passo a passo | Dizer não sem culpa: como sair do automático de agradar | Conceitos P3C (sem estudo citado) |
+| 2026-12-17 | Lista | 5 sinais de que você se mede pelo olhar dos outros | Conceitos P3C (sem estudo citado) |
