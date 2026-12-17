@@ -1,0 +1,39 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "storytelling",
+ "categoria": "Gerar confiança",
+ "tema": "Por que criei a Psicologia das Três Camadas",
+ "sem_foto": true,
+ "legenda_polar": "Origem · Formato · Excesso",
+ "assinatura": "A história da P3C · Edson Costa",
+ "capitulos": {
+  "2": "Capítulo 1 · O que se repetia",
+  "3": "Capítulo 2 · A pergunta",
+  "4": "Capítulo 3 · As três camadas",
+  "5": "Capítulo 4 · Por onde começar",
+  "6": "Capítulo 5 · Hoje"
+ },
+ "capas_alternativas": [
+  "O que o consultório me ensinou sobre *padrões*",
+  "Como nasceu a Psicologia das Três *Camadas*"
+ ],
+ "slides": [
+  {"tipo": "capa", "titulo": "Por que eu criei a Psicologia das Três *Camadas*"},
+  {"tipo": "texto", "paragrafos": [
+    "No consultório, uma cena voltava com frequência.",
+    "A pessoa sabia nomear o que sentia e, mesmo assim, o mesmo roteiro se **repetia**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Faltava entender o padrão que produzia aquilo.",
+    "Passei a perguntar de onde vinha cada reação e como ela tinha ganhado **forma** ao longo da vida."]},
+  {"tipo": "texto", "paragrafos": [
+    "Com os anos de prática, essa leitura se organizou em três camadas.",
+    "A Origem, formada na infância. O Formato, que se cristaliza na adolescência e na juventude. E o Excesso, o que **transborda** hoje."]},
+  {"tipo": "texto", "paragrafos": [
+    "Na P3C, nenhum sintoma é lido sozinho.",
+    "E o trabalho começa pelo que ainda está **preservado**, a parte da estrutura que já aguenta peso."]},
+  {"tipo": "texto", "paragrafos": [
+    "Foram cerca de duas décadas de clínica até o método ganhar nome e instrumentos próprios.",
+    "Eu trabalho com uma hipótese que se revisa a cada encontro, no seu **ritmo**."]},
+  {"tipo": "fecho", "aforismo": "Entender o padrão é parar de *lutar* contra si mesmo.", "cta": "Agende sua primeira conversa"}
+ ]
+}
