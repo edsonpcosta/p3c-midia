@@ -1,0 +1,52 @@
+{
+ "tipo_carrossel": "opinião forte",
+ "palavra_fundo": "2027",
+ "duo": [
+  "O jeito comum",
+  "A P3C pergunta"
+ ],
+ "icone": "calendario",
+ "capas_alternativas": [
+  "O padrão não lê o *calendário*",
+  "Por que as metas de janeiro esbarram no mesmo *roteiro*"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Ano novo não muda o *padrão* sozinho"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Dezembro chega com listas de metas e a vontade de recomeçar.",
+    "Semanas depois, o mesmo **roteiro** costuma voltar."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Força de vontade e uma data marcada para virar a página.",
+    "A P3C pergunta de onde vem o padrão e o que ele ainda **protege** em você."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "O padrão começa na Origem e se cristaliza no Formato, ainda na juventude.",
+    "Ele já foi um jeito de se proteger. Por isso não some só porque o **calendário** virou."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "A virada do ano pode marcar um começo. O trabalho é entender de onde o padrão **vem**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "O calendário vira sozinho. O padrão pede *compreensão*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ],
+ "quadro": "Origem | Formato | Excesso"
+}
