@@ -14,7 +14,7 @@ Versão 2, aprovada por Edson Costa em 02/12/2026 (substitui a de 26/11/2026). A
 
 ## 1. Calendário e rodízio
 
-- Posts de segunda a sábado, às 09:00 (America/Sao_Paulo): carrossel de imagens no Instagram (aprovado em 02/12/2026) e o mesmo carrossel em vídeo animado no TikTok e no YouTube Shorts (aprovado em 19/12/2026). Domingo sem post; a fábrica usa o domingo para preparar a semana.
+- Posts de segunda a sábado, às 09:00 (America/Sao_Paulo): carrossel de imagens no Instagram (aprovado em 02/12/2026) e na página do Facebook, no mesmo padrão do Instagram (aprovado em 19/12/2026), e o mesmo carrossel em vídeo animado no TikTok e no YouTube Shorts (aprovado em 19/12/2026). Domingo sem post; a fábrica usa o domingo para preparar a semana.
 - Os vídeos do próprio Edson saem à tarde.
 - Pauta da semana (aprovada em 06/12/2026; horário ajustado em 06/12/2026): todo domingo, a partir das 14h, a fábrica monta a lista dos temas de segunda a sábado e entrega na pasta "CARROSSÉIS/0 - PAUTA DA SEMANA" do computador do Edson, um arquivo por semana (`AAAA-MM-DD a MM-DD.md`). Dias já agendados no Buffer entram com o tema agendado; dias ainda sem carrossel recebem o tema escolhido no domingo, pelas regras desta página. Os temas planejados ficam registrados em `rodizio.md` (coluna Buffer = "planejado") e a rodada diária usa o tema planejado para o dia, salvo se uma trava falhar. Ao terminar, envia ao Edson uma notificação com a lista de posts da semana (dia, tema, estilo e status).
 - Os 9 estilos seguem em rodízio, nesta ordem, sem fim: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Estudo de caso · 6 Pra salvar · 7 Notícia · 8 Vitrine · 9 Isso contra aquilo.
@@ -98,19 +98,20 @@ Ferramenta principal: **Buffer** (plano gratuito, organização "My organization
 - Canais: Instagram 6b102c078541f09ecb1d3d94 (conta comercial) · TikTok 6b102d178541f09ecb1d48d4 · YouTube 6b102c308541f09ecb1d3f56.
 - Limite do gratuito: 10 posts agendados por canal ao mesmo tempo, sem teto mensal. A fábrica agenda na véspera, então a fila fica em 1 ou 2.
 - create_post com mode customScheduled, dueAt às 09:00 (-03:00), schedulingType automatic. Instagram: metadata.instagram {"type":"post","shouldShareToFeed":true}, slides PNG 1080x1350 com altText. TikTok: o `video.mp4`, metadata.tiktok.title igual ao tema. YouTube: o mesmo `video.mp4`, metadata.youtube {type "short", title = tema, categoryId "27", madeForKids false, privacy "public"}; a legenda vai como descrição.
+- Facebook (aprovado em 19/12/2026): a página não está no Buffer (o plano gratuito comporta só três canais), então vai pelo Metricool: createScheduledPost, blogId 7399564, providers [{"network":"facebook"}], facebookData {"type":"POST"}, os mesmos PNG do Instagram (URLs raw) com mediaAltText, a mesma legenda, publicationDate às 09:00 America/Sao_Paulo, autoPublish true. O gratuito do Metricool publica no máximo 20 posts por mês (cada rede conta um, inclusive as republicações): contar os do mês antes de agendar; se não couber, o Facebook fica sem o post do dia e o Edson é avisado.
 - Os JPG verticais (ttNN.jpg) continuam sendo gerados como reserva (publicação manual), mas não vão mais ao TikTok: desde 18/12/2026 a publicação de posts de foto no TikTok falha pelo Buffer e pelo Metricool.
 - Se um canal falhar (status error, ou post ainda não enviado meia hora depois do horário): avisar o Edson na hora e publicar de novo o mesmo conteúdo por outro caminho (Buffer com shareNow; se o Buffer seguir falhando, Metricool), sem esperar a rodada da noite. Se a mesma falha voltar em dias seguidos, avisar o Edson com o padrão observado.
 - Antes da primeira publicação confirmada de carrossel no TikTok pelo Buffer, acompanhar até o status "sent".
 
-Reserva e métricas: **Metricool** (plano gratuito, blogId 7399564).
-- O gratuito publica no máximo 20 posts por mês, e cada rede conta como um post. Usar só se o Buffer falhar.
+Facebook, reserva e métricas: **Metricool** (plano gratuito, blogId 7399564).
+- O gratuito publica no máximo 20 posts por mês, e cada rede conta como um post. Usar para o Facebook (diário) e quando o Buffer falhar.
 - Fonte das métricas para o relatório mensal (o gratuito guarda 30 dias).
 
 media: URLs raw do GitHub (`https://raw.githubusercontent.com/edsonpcosta/p3c-midia/main/posts/<pasta>/01.png` …). Conferir HTTP 200 antes de agendar.
 
 ## 10. Depois de publicar
 
-- Conferir no Buffer se o post saiu nas três redes (status sent) e avisar o Edson com os links.
+- Conferir se o post saiu nas quatro redes (Buffer: status sent; Metricool: status do Facebook) e avisar o Edson com os links.
 - Copiar a pasta do post para "3 - PUBLICADOS" (AAAA-MM-DD - tema). A pasta antiga quem apaga é o Edson.
 - Acrescentar uma linha em `temas_usados.md` e atualizar `rodizio.md`.
 - Commit e push na main, como Edson Costa.

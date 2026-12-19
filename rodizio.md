@@ -24,4 +24,4 @@ Próximos: 7 Notícia (seg 14/12, publicado) · 8 Vitrine (ter 15/12, publicado 
 | 2026-12-16 | 1 Passo a passo | Atrair | Dizer não sem culpa: como sair do automático de agradar | publicado |
 | 2026-12-17 | 2 Lista | Atrair | 5 sinais de que você se mede pelo olhar dos outros | publicado |
 | 2026-12-18 | 3 Storytelling | Gerar confiança | Por que criei a Psicologia das Três Camadas (falas biográficas a conferir, ver fontes.md) | publicado (aprovado pelo Edson, saiu às 09h40) |
-| 2026-12-19 | 4 Opinião forte | Atrair | Ano novo não muda o padrão sozinho | publicado: Instagram às 09h05; TikTok e YouTube Shorts em vídeo animado às 13h13 (o carrossel de fotos no TikTok falhou no Buffer e no Metricool) |
+| 2026-12-19 | 4 Opinião forte | Atrair | Ano novo não muda o padrão sozinho | publicado: Instagram às 09h05; TikTok e YouTube Shorts em vídeo animado às 13h13 (o carrossel de fotos no TikTok falhou no Buffer e no Metricool); Facebook às 14h13 pelo Metricool |
