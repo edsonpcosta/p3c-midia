@@ -73,7 +73,7 @@ Ler `contexto/product-marketing.md` antes de escrever.
 - Gerar com `CASOS=<pasta> python3 teste/estilos_v3.py <filtro>`.
 - De 6 a 8 slides: capa (gancho, até 12 palavras, um destaque), desenvolvimento (até 45 palavras por slide) e fecho com aforismo, "Agende sua primeira conversa" e logo.
 - O spec traz `tipo_carrossel` e `capas_alternativas`.
-- Versão em vídeo (aprovada em 19/12/2026): `python3 teste/animar.py posts/<pasta>` gera `video.mp4` (1080x1920) a partir do mesmo spec, sem mudar nenhuma palavra. O fundo de cada slide fica parado; as palavras entram uma a uma subindo de leve, o destaque acende por último, a palavra de fundo desliza devagar e o texto se apaga antes do próximo slide (sem corte seco; o último slide fica na tela). Sem música (só trilha própria, sem direitos de terceiros). Olhar o vídeo antes de publicar, como os slides.
+- Versão em vídeo (aprovada em 19/12/2026): `python3 teste/animar.py posts/<pasta>` gera `video.mp4` (1080x1920) a partir do mesmo spec, sem mudar nenhuma palavra. O fundo de cada slide fica parado; as palavras entram uma a uma subindo de leve, o destaque acende por último, a palavra de fundo desliza devagar e o texto se apaga antes do próximo slide (sem corte seco; o último slide fica na tela). Trilha própria (aprovada em 19/12/2026): `teste/trilha.py` compõe por código uma música calma (acordes suaves, baixo, notas tipo sino e reverberação), sem amostras nem direitos de terceiros; a tonalidade e a sequência de acordes variam a cada post, no volume de fundo (-18 LUFS). `--mudo` gera sem música. Olhar o vídeo antes de publicar, como os slides.
 
 ## 7. Legenda
 

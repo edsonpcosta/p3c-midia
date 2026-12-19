@@ -6,8 +6,9 @@ entram uma a uma subindo de leve, a palavra em destaque acende por último, a pa
 fundo desliza devagar e o texto se apaga antes do próximo slide (sem corte seco).
 Uso no TikTok e no YouTube Shorts. O Instagram segue com o carrossel em PNG.
 
-Uso: python3 teste/animar.py posts/<pasta>
-Lê spec.json e os PNG da pasta (para a cor das faixas) e grava video.mp4 na mesma pasta.
+Uso: python3 teste/animar.py posts/<pasta> [--mudo]
+Lê spec.json e os PNG da pasta (para a cor das faixas) e grava video.mp4 na mesma pasta,
+com a trilha própria de teste/trilha.py (a variação muda a cada post). --mudo: sem música.
 """
 import json, pathlib, shutil, subprocess, sys, tempfile
 from collections import Counter
@@ -15,10 +16,12 @@ from collections import Counter
 T = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(T))
 import estilos_v3 as v3  # noqa: E402
+import trilha  # noqa: E402
 from PIL import Image  # noqa: E402
 from playwright.sync_api import sync_playwright  # noqa: E402
 
 FPS = 30
+MUDO = False
 FUNDE = 0.3  # dissolve entre slides (só o fundo muda; o texto já saiu)
 POR_TIPO = {"passo a passo": v3.passo, "lista": v3.lista, "storytelling": v3.story, "opinião forte": v3.opiniao,
             "estudo de caso": v3.estudo, "pra salvar": v3.salvar, "notícia": v3.noticia, "vitrine": v3.vitrine,
@@ -106,10 +109,15 @@ def main(pasta):
         ant = f"x{j}"
     total = sum(d for _, d in segs) - FUNDE * (len(segs) - 1)
     saida = pasta / "video.mp4"
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *entradas,
-                    "-f", "lavfi", "-t", f"{total:.3f}", "-i", "anullsrc=r=44100:cl=stereo",
+    # trilha própria (teste/trilha.py), variação fixa por post; --mudo deixa sem música
+    if MUDO:
+        audio = ["-f", "lavfi", "-t", f"{total:.3f}", "-i", "anullsrc=r=44100:cl=stereo"]; af = []
+    else:
+        wav = tmpd / "trilha.wav"; trilha.gerar(total, pasta.name, wav)
+        audio = ["-i", str(wav)]; af = ["-af", "loudnorm=I=-18:TP=-2:LRA=7"]
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *entradas, *audio,
                     "-filter_complex", ";".join(filtro) if filtro else "[0:v]null[x0]",
-                    "-map", f"[{ant}]", "-map", f"{len(segs)}:a", "-shortest",
+                    "-map", f"[{ant}]", "-map", f"{len(segs)}:a", *af, "-shortest", "-ar", "44100",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-movflags", "+faststart", str(saida)], check=True)
     shutil.rmtree(tmpd)
@@ -117,4 +125,5 @@ def main(pasta):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    MUDO = "--mudo" in sys.argv
+    main([a for a in sys.argv[1:] if not a.startswith("--")][0])
