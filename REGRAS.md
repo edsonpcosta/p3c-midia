@@ -1,6 +1,6 @@
 # Fábrica de carrosséis P3C · regras de produção
 
-Versão 2, aprovada por Edson Costa em 02/12/2026 (substitui a de 26/11/2026). Nada aqui muda sem a aprovação dele.
+Versão 2, aprovada por Edson Costa em 02/12/2026 (substitui a de 26/11/2026). Atualizada com a aprovação dele em 19/12/2026: carrossel em vídeo animado para o TikTok e o YouTube Shorts. Nada aqui muda sem a aprovação dele.
 
 ## 0. Objetivo e diretriz
 
@@ -14,7 +14,7 @@ Versão 2, aprovada por Edson Costa em 02/12/2026 (substitui a de 26/11/2026). N
 
 ## 1. Calendário e rodízio
 
-- Posts de segunda a sábado, às 09:00 (America/Sao_Paulo), no Instagram e no TikTok (aprovado em 02/12/2026). Domingo sem post; a fábrica usa o domingo para preparar a semana.
+- Posts de segunda a sábado, às 09:00 (America/Sao_Paulo): carrossel de imagens no Instagram (aprovado em 02/12/2026) e o mesmo carrossel em vídeo animado no TikTok e no YouTube Shorts (aprovado em 19/12/2026). Domingo sem post; a fábrica usa o domingo para preparar a semana.
 - Os vídeos do próprio Edson saem à tarde.
 - Pauta da semana (aprovada em 06/12/2026; horário ajustado em 06/12/2026): todo domingo, a partir das 14h, a fábrica monta a lista dos temas de segunda a sábado e entrega na pasta "CARROSSÉIS/0 - PAUTA DA SEMANA" do computador do Edson, um arquivo por semana (`AAAA-MM-DD a MM-DD.md`). Dias já agendados no Buffer entram com o tema agendado; dias ainda sem carrossel recebem o tema escolhido no domingo, pelas regras desta página. Os temas planejados ficam registrados em `rodizio.md` (coluna Buffer = "planejado") e a rodada diária usa o tema planejado para o dia, salvo se uma trava falhar. Ao terminar, envia ao Edson uma notificação com a lista de posts da semana (dia, tema, estilo e status).
 - Os 9 estilos seguem em rodízio, nesta ordem, sem fim: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Estudo de caso · 6 Pra salvar · 7 Notícia · 8 Vitrine · 9 Isso contra aquilo.
@@ -73,6 +73,7 @@ Ler `contexto/product-marketing.md` antes de escrever.
 - Gerar com `CASOS=<pasta> python3 teste/estilos_v3.py <filtro>`.
 - De 6 a 8 slides: capa (gancho, até 12 palavras, um destaque), desenvolvimento (até 45 palavras por slide) e fecho com aforismo, "Agende sua primeira conversa" e logo.
 - O spec traz `tipo_carrossel` e `capas_alternativas`.
+- Versão em vídeo (aprovada em 19/12/2026): `python3 teste/animar.py posts/<pasta>` gera `video.mp4` (1080x1920) a partir do mesmo spec, sem mudar nenhuma palavra. O fundo de cada slide fica parado; as palavras entram uma a uma subindo de leve, o destaque acende por último, a palavra de fundo desliza devagar e o texto se apaga antes do próximo slide (sem corte seco; o último slide fica na tela). Sem música (só trilha própria, sem direitos de terceiros). Olhar o vídeo antes de publicar, como os slides.
 
 ## 7. Legenda
 
@@ -96,7 +97,9 @@ Se qualquer trava falhar, nada vai ao ar: o post fica como rascunho no Buffer (s
 Ferramenta principal: **Buffer** (plano gratuito, organização "My organization", id 6b102b26f5294b7fc4364477).
 - Canais: Instagram 6b102c078541f09ecb1d3d94 (conta comercial) · TikTok 6b102d178541f09ecb1d48d4 · YouTube 6b102c308541f09ecb1d3f56.
 - Limite do gratuito: 10 posts agendados por canal ao mesmo tempo, sem teto mensal. A fábrica agenda na véspera, então a fila fica em 1 ou 2.
-- create_post com mode customScheduled, dueAt às 09:00 (-03:00), schedulingType automatic. Instagram: metadata.instagram {"type":"post","shouldShareToFeed":true}, slides PNG 1080x1350 com altText. TikTok: slides em JPG (o TikTok recusa PNG), versão vertical 1080x1920, metadata.tiktok.title igual ao tema.
+- create_post com mode customScheduled, dueAt às 09:00 (-03:00), schedulingType automatic. Instagram: metadata.instagram {"type":"post","shouldShareToFeed":true}, slides PNG 1080x1350 com altText. TikTok: o `video.mp4`, metadata.tiktok.title igual ao tema. YouTube: o mesmo `video.mp4`, metadata.youtube {type "short", title = tema, categoryId "27", madeForKids false, privacy "public"}; a legenda vai como descrição.
+- Os JPG verticais (ttNN.jpg) continuam sendo gerados como reserva (publicação manual), mas não vão mais ao TikTok: desde 18/12/2026 a publicação de posts de foto no TikTok falha pelo Buffer e pelo Metricool.
+- Se um canal falhar (status error, ou post ainda não enviado meia hora depois do horário): avisar o Edson na hora e publicar de novo o mesmo conteúdo por outro caminho (Buffer com shareNow; se o Buffer seguir falhando, Metricool), sem esperar a rodada da noite. Se a mesma falha voltar em dias seguidos, avisar o Edson com o padrão observado.
 - Antes da primeira publicação confirmada de carrossel no TikTok pelo Buffer, acompanhar até o status "sent".
 
 Reserva e métricas: **Metricool** (plano gratuito, blogId 7399564).
@@ -107,7 +110,7 @@ media: URLs raw do GitHub (`https://raw.githubusercontent.com/edsonpcosta/p3c-mi
 
 ## 10. Depois de publicar
 
-- Conferir no Buffer se o post saiu nas duas redes (status sent) e avisar o Edson com os links.
+- Conferir no Buffer se o post saiu nas três redes (status sent) e avisar o Edson com os links.
 - Copiar a pasta do post para "3 - PUBLICADOS" (AAAA-MM-DD - tema). A pasta antiga quem apaga é o Edson.
 - Acrescentar uma linha em `temas_usados.md` e atualizar `rodizio.md`.
 - Commit e push na main, como Edson Costa.
@@ -118,7 +121,7 @@ media: URLs raw do GitHub (`https://raw.githubusercontent.com/edsonpcosta/p3c-mi
 - Comparar os 9 estilos e as três categorias (atrair, gerar confiança, convidar) em salvamentos, compartilhamentos, visitas ao perfil e cliques no link.
 - Entregar ao Edson em uma página curta: o que funcionou, o que não funcionou e até três ajustes propostos. Nenhum ajuste entra nas regras sem a aprovação dele.
 
-## 12. Vídeos animados (em teste)
+## 12. Vídeos animados de notícia (em teste; a versão em vídeo dos carrosséis está na seção 6)
 
 - Modelo de teste: `modelo/video_noticia.html` (1080x1920, até 1 minuto, trilha própria sem direitos de terceiros).
 - Ainda não entram na publicação automática. Só são publicados com o OK do Edson.

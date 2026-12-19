@@ -5,7 +5,7 @@ Ordem: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Est
 Até 10/12 a agenda está ocupada pelos carrosséis já aprovados (soltos a pedido do Edson em 02/12).
 A partir de 11/12, a fábrica produz os novos seguindo os estilos que ainda não saíram nesta volta, e depois retoma a ordem:
 
-Próximos: 7 Notícia (seg 14/12, publicado) · 8 Vitrine (ter 15/12, publicado às 13h44 com OK do Edson) · 1 Passo a passo (qua 16/12, publicado) · 2 Lista (qui 17/12, publicado) · 3 Storytelling (sex 18/12, publicado às 09h40 com OK do Edson) · 4 Opinião forte (sáb 19/12, agendado) · **depois 5 Estudo de caso**, 6 Pra salvar, 7 Notícia…
+Próximos: 7 Notícia (seg 14/12, publicado) · 8 Vitrine (ter 15/12, publicado às 13h44 com OK do Edson) · 1 Passo a passo (qua 16/12, publicado) · 2 Lista (qui 17/12, publicado) · 3 Storytelling (sex 18/12, publicado às 09h40 com OK do Edson) · 4 Opinião forte (sáb 19/12, publicado) · **depois 5 Estudo de caso**, 6 Pra salvar, 7 Notícia…
 
 | Data | Estilo | Categoria | Tema | Buffer |
 |---|---|---|---|---|
@@ -24,4 +24,4 @@ Próximos: 7 Notícia (seg 14/12, publicado) · 8 Vitrine (ter 15/12, publicado 
 | 2026-12-16 | 1 Passo a passo | Atrair | Dizer não sem culpa: como sair do automático de agradar | publicado |
 | 2026-12-17 | 2 Lista | Atrair | 5 sinais de que você se mede pelo olhar dos outros | publicado |
 | 2026-12-18 | 3 Storytelling | Gerar confiança | Por que criei a Psicologia das Três Camadas (falas biográficas a conferir, ver fontes.md) | publicado (aprovado pelo Edson, saiu às 09h40) |
-| 2026-12-19 | 4 Opinião forte | Atrair | Ano novo não muda o padrão sozinho | agendado |
+| 2026-12-19 | 4 Opinião forte | Atrair | Ano novo não muda o padrão sozinho | publicado: Instagram às 09h05; TikTok e YouTube Shorts em vídeo animado às 13h13 (o carrossel de fotos no TikTok falhou no Buffer e no Metricool) |
