@@ -72,7 +72,7 @@ SET = "(t)=>document.getAnimations().forEach(a=>{a.pause(); a.currentTime=t*1000
 def cor_borda(png):
     im = Image.open(png).convert("RGB")
     def moda(y): return Counter(list(im.crop((0, y, im.width, y + 1)).tobytes()[k:k + 3] for k in range(0, im.width * 3, 3))).most_common(1)[0][0]
-    return "rgb(%d,%d,%d)" % tuple(moda(0)), "rgb(%d,%d,%d)" % tuple(moda(im.height - 1))
+    return "rgb(%d,%d,%d)" % tuple(moda(24)), "rgb(%d,%d,%d)" % tuple(moda(im.height - 1))  # y=24: abaixo da barra de progresso
 
 
 def main(pasta):

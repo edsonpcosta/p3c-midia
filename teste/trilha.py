@@ -68,7 +68,9 @@ def gerar(dur, semente, saida):
     L = np.zeros(total); R = np.zeros(total)
 
     def soma(sig, t0, g, pan=0.0):
-        i = int(t0 * SR); j = min(total, i + len(sig))
+        i = int(t0 * SR)
+        if i < 0: sig = sig[-i:]; i = 0  # sino adiantado pelo jitter antes do início
+        j = min(total, i + len(sig))
         if i >= total: return
         L[i:j] += sig[:j - i] * g * (1 - pan) ; R[i:j] += sig[:j - i] * g * (1 + pan)
 

@@ -246,7 +246,7 @@ def estudo(spec):
             out.append(f'<div class="s dark capa"><div class="eb">Estudo de caso · pesquisa</div><div style="position:absolute;right:96px;top:140px">{ic("lupa",0)}</div>'
                        f'<div class="waffle wd" style="width:400px;margin-top:80px">{waffle(kw)}</div><h1 style="font-size:84px">{fmt(s["titulo"])}</h1><div class="swipe">Deslize para ler</div>{foot(i,n)}</div>')
         elif t == "dado":
-            out.append(f'<div class="s ec">{bar(i,n)}<div class="lb">O número</div><div class="ecrow" style="margin-top:auto"><div class="waffle" style="margin-top:0">{waffle(kw)}</div><div class="ecbig">{html.escape(s["numero"])}</div></div>'
+            out.append(f'<div class="s ec">{bar(i,n)}<div class="lb">O número</div><div class="ecrow" style="margin-top:auto"><div class="waffle" style="margin-top:0">{waffle(int(s.get("waffle", kw)))}</div><div class="ecbig">{html.escape(s["numero"])}</div></div>'
                        f'<div class="ecleg">{fmt(s["legenda"])}</div><div class="ecsrc">Fonte: {html.escape(s["fonte"])}</div><div style="margin-top:auto"></div>{foot(i,n)}</div>')
         elif t == "texto" and i == 3:
             linhas = "".join(f'<div>{ic(a,70)}<span>{html.escape(b)}<small>{html.escape(c)}</small></span></div>' for a, b, c in ficha)

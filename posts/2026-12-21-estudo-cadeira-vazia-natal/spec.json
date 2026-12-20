@@ -1,0 +1,38 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "estudo de caso",
+ "categoria": "Atrair",
+ "tema": "Natal com uma cadeira vazia: o luto que aparece nas festas",
+ "fonte": "Carr e colegas, 2014",
+ "fonte_barras": "Carr e colegas, 2014",
+ "waffle": 33,
+ "ficha": [
+  ["pessoas", "Viúvos e viúvas idosos", "nos Estados Unidos, comparados a casais que seguiam casados"],
+  ["calendario", "Antes e depois da perda", "entrevistas aos 6 e aos 18 meses"],
+  ["lupa", "Datas especiais", "como o aniversário de quem morreu e o mês depois das festas"]
+ ],
+ "capas_alternativas": [
+  "Natal com uma cadeira *vazia* à mesa",
+  "Quando a *saudade* aparece no calendário"
+ ],
+ "slides": [
+  {"tipo": "capa", "titulo": "Por que a cadeira *vazia* pesa mais nas datas especiais"},
+  {"tipo": "dado", "numero": "6 meses", "waffle": 33,
+   "legenda": "Nos primeiros 6 meses de luto, viúvos idosos ouvidos nos Estados Unidos relataram mais **sofrimento** nos meses de datas especiais.",
+   "fonte": "Carr e colegas, 2014"},
+  {"tipo": "texto", "paragrafos": [
+    "Um estudo acompanhou viúvos e viúvas idosos nos Estados Unidos. Eles foram entrevistados antes da perda e de novo aos 6 e aos 18 meses.",
+    "Casais que seguiam casados serviram de **comparação**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Pela leitura da P3C, a data toca a Origem do vínculo, o lugar que aquela pessoa ocupava na sua história.",
+    "Na mesa da festa, a **falta** transborda como Excesso, em choro, irritação ou pressa de ir embora da ceia."]},
+  {"tipo": "dado", "numero": "18 meses", "waffle": 100,
+   "legenda": "Aos 18 meses da perda, essa diferença ligada às datas já não **aparecia** nas entrevistas.",
+   "fonte": "Carr e colegas, 2014"},
+  {"tipo": "texto", "paragrafos": [
+    "Se este Natal tem uma cadeira vazia, vale dar um lugar para a saudade, sem a cobrança de estar bem.",
+    "Uma lembrança dita em voz alta ou o prato que a pessoa fazia podem caber na **mesa**."]},
+  {"tipo": "fecho", "aforismo": "A cadeira fica vazia. O *vínculo* segue fazendo parte da sua história.",
+   "cta": "Agende sua primeira conversa", "fonte": "Carr e colegas, 2014"}
+ ]
+}
