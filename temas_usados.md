@@ -21,3 +21,4 @@
 | 2026-12-17 | Lista | 5 sinais de que você se mede pelo olhar dos outros | Conceitos P3C (sem estudo citado) |
 | 2026-12-18 | Storytelling | Por que criei a Psicologia das Três Camadas | Conceitos P3C (sem estudo citado); falas a conferir com o Edson |
 | 2026-12-19 | Opinião forte | Ano novo não muda o padrão sozinho | Conceitos P3C (sem estudo citado) |
+| 2026-12-21 | Estudo de caso | Natal com uma cadeira vazia: o luto que aparece nas festas | Carr, Sonnega, Nesse e House (2014), The Journals of Gerontology: Series B (resumo lido) |
