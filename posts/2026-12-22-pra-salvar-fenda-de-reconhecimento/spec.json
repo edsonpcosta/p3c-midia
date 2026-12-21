@@ -1,0 +1,32 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "pra salvar",
+ "categoria": "Gerar confiança",
+ "tema": "Fenda de Reconhecimento: 6 sinais de que você estranha o que te faz bem",
+ "capas_alternativas": [
+  "Quando o que faz bem parece *estranho*",
+  "Por que a calma às vezes *incomoda*"
+ ],
+ "slides": [
+  {"tipo": "capa", "titulo": "6 sinais de que você *estranha* o que te faz bem"},
+  {"tipo": "texto", "paragrafos": [
+    "Na P3C, Fenda de Reconhecimento é o nome de um filtro aprendido cedo.",
+    "Ele faz o que é saudável parecer **estranho**, porque destoa do jeito que a pessoa aprendeu a se proteger."]},
+  {"tipo": "item", "num": "01", "titulo": "Nas relações", "paragrafos": [
+    "Afeto tranquilo parece sem graça, e a intensidade parece amor.",
+    "Um elogio sincero gera mais desconfiança do que alegria.",
+    "Quando alguém cuida de você, surge a vontade de se afastar."]},
+  {"tipo": "item", "num": "02", "titulo": "Com você", "paragrafos": [
+    "Descansar dá culpa, mesmo com tudo feito.",
+    "Uma fase boa vem acompanhada da espera pelo pior.",
+    "Pedir ajuda parece mais difícil do que dar conta de tudo sem ninguém."]},
+  {"tipo": "item", "num": "03", "titulo": "Para observar", "paragrafos": [
+    "O que costuma me incomodar quando as coisas vão bem?",
+    "Que lugar a calma ocupava na casa em que cresci?",
+    "O que eu faço logo depois de receber cuidado?"]},
+  {"tipo": "texto", "paragrafos": [
+    "Repare nos sinais sem julgamento. Eles mostram um jeito antigo de se proteger.",
+    "Quando aparecem sempre, em vários lugares da vida, vale olhar com **calma** para essa história."]},
+  {"tipo": "fecho", "aforismo": "Estranhar o que faz bem também tem uma *origem*.", "cta": "Agende sua primeira conversa"}
+ ]
+}
