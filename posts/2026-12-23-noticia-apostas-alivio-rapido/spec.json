@@ -1,0 +1,39 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "notícia",
+ "categoria": "Atrair",
+ "tema": "Apostas on-line e a promessa de alívio rápido",
+ "edicao": "23 dez 2026",
+ "palavra_fundo": "Aposta",
+ "selo_recorte": "Estudo de 2026",
+ "subtitulo": "Um estudo de 2026, lido pela P3C",
+ "chamadas": {
+  "3": "O que o estudo viu",
+  "4": "O que ele permite dizer",
+  "5": "O padrão por trás",
+  "6": "No seu dia a dia"
+ },
+ "capas_alternativas": [
+  "Apostar para aliviar o mal-estar tem um *custo*",
+  "O que a aposta tenta *acalmar*"
+ ],
+ "slides": [
+  {"tipo": "capa", "titulo": "Quando a aposta promete um *alívio* rápido"},
+  {"tipo": "recorte", "veiculo": "Psychology of Addictive Behaviors", "data": "fev 2026",
+   "manchete": "Apostar para aliviar o mal-estar aparece ligado a gastar mais, mostra acompanhamento de quatro semanas"},
+  {"tipo": "texto", "paragrafos": [
+    "Pesquisadores na Austrália acompanharam 132 adultos que apostam, duas vezes por dia, pelo celular, durante 28 dias.",
+    "Quando o motivo do momento era lidar com o mal-estar, a chance de gastar mais foi cerca de duas vezes **maior**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Quase todos os participantes já relatavam problemas com apostas. O estudo mostra uma associação e não prova causa.",
+    "Uma revisão de 53 estudos, também de 2026, encontrou os motivos para apostar ligados à gravidade do jogo **problemático**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Na leitura da P3C, a aposta pode funcionar como Excesso, um alívio rápido para um mal-estar que vem de antes.",
+    "Por baixo, costuma haver um Formato que aprendeu a buscar saída fora de si quando a tensão **sobe**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Repare no que você sente pouco antes da vontade de apostar.",
+    "Esse momento conta muito sobre o que a aposta está tentando **acalmar**."]},
+  {"tipo": "fecho", "aforismo": "O alívio que a aposta promete aponta para uma dor que merece *escuta*.",
+   "cta": "Agende sua primeira conversa"}
+ ]
+}
