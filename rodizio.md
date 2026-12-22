@@ -5,7 +5,7 @@ Ordem: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Est
 Até 10/12 a agenda está ocupada pelos carrosséis já aprovados (soltos a pedido do Edson em 02/12).
 A partir de 11/12, a fábrica produz os novos seguindo os estilos que ainda não saíram nesta volta, e depois retoma a ordem:
 
-Próximos: 7 Notícia (seg 14/12, publicado) · 8 Vitrine (ter 15/12, publicado às 13h44 com OK do Edson) · 1 Passo a passo (qua 16/12, publicado) · 2 Lista (qui 17/12, publicado) · 3 Storytelling (sex 18/12, publicado às 09h40 com OK do Edson) · 4 Opinião forte (sáb 19/12, publicado) · 5 Estudo de caso (seg 21/12, agendado) · 6 Pra salvar (ter 22/12, agendado) · **7 Notícia (qua 23/12, planejado)** · 8 Vitrine (qui 24/12, a definir com o Edson) · 9 Isso contra aquilo (sex 25/12, planejado) · 1 Passo a passo (sáb 26/12, planejado) · depois 2 Lista, 3 Storytelling…
+Próximos: 7 Notícia (seg 14/12, publicado) · 8 Vitrine (ter 15/12, publicado às 13h44 com OK do Edson) · 1 Passo a passo (qua 16/12, publicado) · 2 Lista (qui 17/12, publicado) · 3 Storytelling (sex 18/12, publicado às 09h40 com OK do Edson) · 4 Opinião forte (sáb 19/12, publicado) · 5 Estudo de caso (seg 21/12, agendado) · 6 Pra salvar (ter 22/12, publicado) · **7 Notícia (qua 23/12, rascunho)** · 8 Vitrine (qui 24/12, a definir com o Edson) · 9 Isso contra aquilo (sex 25/12, planejado) · 1 Passo a passo (sáb 26/12, planejado) · depois 2 Lista, 3 Storytelling…
 
 | Data | Estilo | Categoria | Tema | Buffer |
 |---|---|---|---|---|
@@ -26,8 +26,8 @@ Próximos: 7 Notícia (seg 14/12, publicado) · 8 Vitrine (ter 15/12, publicado 
 | 2026-12-18 | 3 Storytelling | Gerar confiança | Por que criei a Psicologia das Três Camadas (falas biográficas a conferir, ver fontes.md) | publicado (aprovado pelo Edson, saiu às 09h40) |
 | 2026-12-19 | 4 Opinião forte | Atrair | Ano novo não muda o padrão sozinho | publicado: Instagram às 09h05; TikTok e YouTube Shorts em vídeo animado às 13h13 (o carrossel de fotos no TikTok falhou no Buffer e no Metricool); Facebook às 14h13 pelo Metricool |
 | 2026-12-21 | 5 Estudo de caso | Atrair | Natal com uma cadeira vazia: o luto que aparece nas festas | publicado nos quatro canais (Instagram, TikTok e YouTube Shorts pelo Buffer; Facebook pelo Metricool), 09:00 |
-| 2026-12-22 | 6 Pra salvar | Gerar confiança | Fenda de Reconhecimento: 6 sinais de que você estranha o que te faz bem | agendado (Instagram, TikTok e YouTube Shorts no Buffer; Facebook no Metricool), 09:00 |
-| 2026-12-23 | 7 Notícia | Atrair | Apostas on-line e a promessa de alívio rápido (pesquisa a confirmar) | planejado |
+| 2026-12-22 | 6 Pra salvar | Gerar confiança | Fenda de Reconhecimento: 6 sinais de que você estranha o que te faz bem | publicado nos quatro canais (Instagram, TikTok e YouTube Shorts pelo Buffer; Facebook pelo Metricool), 09:00 |
+| 2026-12-23 | 7 Notícia | Atrair | Apostas on-line e a promessa de alívio rápido | rascunho (texto integral das fontes não lido; aguarda OK do Edson; rascunhos prontos para 09:00 no Buffer e no Metricool) |
 | 2026-12-24 | 8 Vitrine | Convidar | A definir com o Edson (sugestão: Primeira conversa on-line ou presencial: como funciona e como agendar, só elementos gráficos) | a definir |
 | 2026-12-25 | 9 Isso contra aquilo | Atrair | Perdoar ou fingir que esqueceu | planejado |
 | 2026-12-26 | 1 Passo a passo | Gerar confiança | Do Excesso à Origem: como a P3C rastreia um padrão, passo a passo | planejado |
