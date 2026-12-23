@@ -27,7 +27,7 @@ Próximos: 7 Notícia (seg 14/12, publicado) · 8 Vitrine (ter 15/12, publicado 
 | 2026-12-19 | 4 Opinião forte | Atrair | Ano novo não muda o padrão sozinho | publicado: Instagram às 09h05; TikTok e YouTube Shorts em vídeo animado às 13h13 (o carrossel de fotos no TikTok falhou no Buffer e no Metricool); Facebook às 14h13 pelo Metricool |
 | 2026-12-21 | 5 Estudo de caso | Atrair | Natal com uma cadeira vazia: o luto que aparece nas festas | publicado nos quatro canais (Instagram, TikTok e YouTube Shorts pelo Buffer; Facebook pelo Metricool), 09:00 |
 | 2026-12-22 | 6 Pra salvar | Gerar confiança | Fenda de Reconhecimento: 6 sinais de que você estranha o que te faz bem | publicado nos quatro canais (Instagram, TikTok e YouTube Shorts pelo Buffer; Facebook pelo Metricool), 09:00 |
-| 2026-12-23 | 7 Notícia | Atrair | Apostas on-line e a promessa de alívio rápido | não publicado: o Edson pediu para não postar em 23/12 (vai gravar um vídeo); rascunhos guardados no Buffer e no Metricool |
+| 2026-12-23 | 7 Notícia | Atrair | Apostas on-line e a promessa de alívio rápido | não publicado: o Edson pediu para não postar em 23/12 (vai gravar um vídeo) e mandou postar na semana de 28/12 a 02/01; o dia sai na pauta de domingo (27/12); rascunhos prontos no Buffer e no Metricool (pasta posts/2026-12-23-noticia-apostas-alivio-rapido) |
 | 2026-12-24 | Avulso (fora do rodízio) | Gerar confiança | Mensagem de Natal (arte enviada pelo Edson) | agendado (Instagram, TikTok e YouTube Shorts no Buffer; Facebook no Metricool), 09:00 |
 | 2026-12-25 | 9 Isso contra aquilo | Atrair | Perdoar ou fingir que esqueceu | planejado |
 | 2026-12-26 | 1 Passo a passo | Gerar confiança | Do Excesso à Origem: como a P3C rastreia um padrão, passo a passo | planejado |
