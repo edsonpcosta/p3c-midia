@@ -80,6 +80,7 @@ Ler `contexto/product-marketing.md` antes de escrever.
 - De 3 a 5 parágrafos curtos; primeira linha forte, com as palavras que a pessoa digitaria na busca do Instagram ou do TikTok (ex.: "ansiedade na adolescência").
 - Para pesquisa e notícia: "Fonte: autor ou veículo, data" e o link.
 - Fecho: "Agende sua primeira conversa pelo link na bio."
+- Exceção (aprovada por Edson Costa em 23/12/2026): mensagens de datas comemorativas (Natal, Ano Novo e semelhantes) saem sem o convite "Agende sua primeira conversa", na legenda e na arte; o convite fica só nos posts de conteúdo.
 - Hashtags: de 5 a 8, sempre #psicologiadastrescamadas.
 
 ## 8. Travas antes de publicar (todas obrigatórias)
