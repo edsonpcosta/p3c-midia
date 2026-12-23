@@ -23,4 +23,5 @@
 | 2026-12-19 | Opinião forte | Ano novo não muda o padrão sozinho | Conceitos P3C (sem estudo citado) |
 | 2026-12-21 | Estudo de caso | Natal com uma cadeira vazia: o luto que aparece nas festas | Carr, Sonnega, Nesse e House (2014), The Journals of Gerontology: Series B (resumo lido) |
 | 2026-12-22 | Pra salvar | Fenda de Reconhecimento: 6 sinais de que você estranha o que te faz bem | Conceitos P3C (sem estudo citado) |
-| 2026-12-23 | Notícia | Apostas on-line e a promessa de alívio rápido (rascunho, aguarda OK) | Hawker et al. (2026), Psychology of Addictive Behaviors; Dias et al. (2026), Current Addiction Reports (resumos lidos; texto integral não) |
+| 2026-12-23 | Notícia | Apostas on-line e a promessa de alívio rápido (não publicado, a pedido do Edson) | Hawker et al. (2026), Psychology of Addictive Behaviors; Dias et al. (2026), Current Addiction Reports (resumos lidos; texto integral não) |
+| 2026-12-24 | Avulso | Mensagem de Natal (arte do Edson) | - |
