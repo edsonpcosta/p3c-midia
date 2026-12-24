@@ -1,0 +1,30 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "isso contra aquilo",
+ "categoria": "Atrair",
+ "tema": "Perdoar ou fingir que esqueceu",
+ "rotulos": ["Fingir que esqueceu", "Perdoar"],
+ "capas_alternativas": [
+  "A mágoa que volta na *ceia*",
+  "Por que o assunto ainda *aperta*"
+ ],
+ "slides": [
+  {"tipo": "capa", "titulo": "*Perdoar* ou fingir que esqueceu"},
+  {"tipo": "texto", "paragrafos": [
+    "Por fora, os dois podem parecer paz.",
+    "A diferença aparece no que a mágoa continua fazendo **depois**. Perdoar também não obriga ninguém a se reaproximar de quem feriu. Veja quatro cenas."]},
+  {"tipo": "item", "num": "1", "titulo": "Na ceia de família", "paragrafos": [
+    "Sorrir na mesa e passar a noite medindo cada palavra da pessoa.",
+    "Sentar à mesa lembrando do que aconteceu, sem precisar cobrar a conta de **novo**."]},
+  {"tipo": "item", "num": "2", "titulo": "Quando o assunto volta", "paragrafos": [
+    "Dizer que já passou e sentir o peito apertar quando o nome aparece.",
+    "Lembrar do que doeu sem que a lembrança decida o seu **dia**."]},
+  {"tipo": "item", "num": "3", "titulo": "Numa briga nova", "paragrafos": [
+    "Trazer a mágoa antiga como argumento, anos depois.",
+    "Falar do que incomoda agora, sem reabrir o passado a cada **conversa**."]},
+  {"tipo": "item", "num": "4", "titulo": "Com você", "paragrafos": [
+    "Engolir o que sentiu para manter a paz e chamar isso de maturidade.",
+    "Reconhecer a dor primeiro e, no seu tempo, decidir o que fazer com **ela**."]},
+  {"tipo": "fecho", "aforismo": "Esquecer à força guarda a mágoa. Perdoar começa por *lembrar*.", "cta": "Agende sua primeira conversa"}
+ ]
+}
