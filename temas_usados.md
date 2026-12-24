@@ -25,3 +25,4 @@
 | 2026-12-22 | Pra salvar | Fenda de Reconhecimento: 6 sinais de que você estranha o que te faz bem | Conceitos P3C (sem estudo citado) |
 | 2026-12-23 | Notícia | Apostas on-line e a promessa de alívio rápido (não publicado, a pedido do Edson) | Hawker et al. (2026), Psychology of Addictive Behaviors; Dias et al. (2026), Current Addiction Reports (resumos lidos; texto integral não) |
 | 2026-12-24 | Avulso | Mensagem de Natal (arte do Edson) | - |
+| 2026-12-24 | Avulso | Fim de ano: Uma pergunta por trás de todas (arte do Edson) | Métricas do próprio perfil, 12/08 a 23/12/2026 |
