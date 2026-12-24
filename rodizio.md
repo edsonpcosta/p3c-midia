@@ -5,7 +5,7 @@ Ordem: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Est
 Até 10/12 a agenda está ocupada pelos carrosséis já aprovados (soltos a pedido do Edson em 02/12).
 A partir de 11/12, a fábrica produz os novos seguindo os estilos que ainda não saíram nesta volta, e depois retoma a ordem:
 
-Próximos: 7 Notícia (seg 14/12, publicado) · 8 Vitrine (ter 15/12, publicado às 13h44 com OK do Edson) · 1 Passo a passo (qua 16/12, publicado) · 2 Lista (qui 17/12, publicado) · 3 Storytelling (sex 18/12, publicado às 09h40 com OK do Edson) · 4 Opinião forte (sáb 19/12, publicado) · 5 Estudo de caso (seg 21/12, agendado) · 6 Pra salvar (ter 22/12, publicado) · **7 Notícia (qua 23/12, não publicado a pedido do Edson)** · Natal avulso (qui 24/12) · 8 Vitrine (pendente) · 9 Isso contra aquilo (sex 25/12, planejado) · 1 Passo a passo (sáb 26/12, planejado) · depois 2 Lista, 3 Storytelling…
+Próximos: 7 Notícia (seg 14/12, publicado) · 8 Vitrine (ter 15/12, publicado às 13h44 com OK do Edson) · 1 Passo a passo (qua 16/12, publicado) · 2 Lista (qui 17/12, publicado) · 3 Storytelling (sex 18/12, publicado às 09h40 com OK do Edson) · 4 Opinião forte (sáb 19/12, publicado) · 5 Estudo de caso (seg 21/12, agendado) · 6 Pra salvar (ter 22/12, publicado) · **7 Notícia (qua 23/12, não publicado a pedido do Edson)** · Natal avulso (qui 24/12) · 8 Vitrine (pendente) · 9 Isso contra aquilo (sex 25/12, agendado) · 1 Passo a passo (sáb 26/12, planejado) · depois 2 Lista, 3 Storytelling…
 
 | Data | Estilo | Categoria | Tema | Buffer |
 |---|---|---|---|---|
@@ -30,5 +30,5 @@ Próximos: 7 Notícia (seg 14/12, publicado) · 8 Vitrine (ter 15/12, publicado 
 | 2026-12-23 | 7 Notícia | Atrair | Apostas on-line e a promessa de alívio rápido | não publicado: o Edson pediu para não postar em 23/12 (vai gravar um vídeo) e mandou postar na semana de 28/12 a 02/01; o dia sai na pauta de domingo (27/12); rascunhos prontos no Buffer e no Metricool (pasta posts/2026-12-23-noticia-apostas-alivio-rapido) |
 | 2026-12-24 | Avulso (fora do rodízio) | Gerar confiança | Mensagem de Natal (arte enviada pelo Edson) | publicado nos quatro canais, 09:00 |
 | 2026-12-24 | Avulso de fim de ano (fora do rodízio) | Gerar confiança | Uma pergunta por trás de todas: por que você funciona assim? (carrossel do Edson, "PRONTOS PARA POSTAR") | publicado a pedido do Edson às 11h42: Instagram e TikTok (vídeo) pelo Buffer; Facebook e YouTube Shorts pelo Metricool às 11h48 (o Buffer recusou um segundo Short no mesmo dia) |
-| 2026-12-25 | 9 Isso contra aquilo | Atrair | Perdoar ou fingir que esqueceu | planejado |
+| 2026-12-25 | 9 Isso contra aquilo | Atrair | Perdoar ou fingir que esqueceu | agendado nos quatro canais, 09:00 (Instagram, TikTok e YouTube Shorts pelo Buffer; Facebook pelo Metricool); pasta posts/2026-12-25-contra-perdoar-ou-fingir |
 | 2026-12-26 | 1 Passo a passo | Gerar confiança | Do Excesso à Origem: como a P3C rastreia um padrão, passo a passo | planejado |
