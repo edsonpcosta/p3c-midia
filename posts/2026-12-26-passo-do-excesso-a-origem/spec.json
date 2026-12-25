@@ -1,0 +1,67 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "passo a passo",
+ "fantasma": "origem",
+ "risco": "“Eu sou assim mesmo.”",
+ "capas_alternativas": [
+  "De onde vem o padrão que *volta* sempre",
+  "Como a P3C lê o que se *repete* em você"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "4 passos que a P3C percorre do Excesso até a *Origem*"
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Quando o mesmo roteiro se repete, muita gente conclui que aquele é o seu jeito e pronto.",
+    "Na P3C, o que se repete tem uma **história**, e a leitura começa pelo que está à vista."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "1",
+   "titulo": "Começar pelo Excesso",
+   "paragrafos": [
+    "O ponto de partida é o que transborda hoje, na reação que se repete. É a parte da história que a pessoa já sabe **contar**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "2",
+   "titulo": "Olhar como o padrão ganhou forma",
+   "paragrafos": [
+    "Na adolescência e na juventude, algumas respostas viram regra. O Formato mostra que crença e que autoimagem sustentam a **repetição**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "3",
+   "titulo": "Chegar à Origem",
+   "paragrafos": [
+    "A investigação volta à base emocional da infância, onde o vínculo e a segurança se formaram. Ali costuma estar o que o padrão tenta **proteger**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "4",
+   "titulo": "Montar uma hipótese revisável",
+   "paragrafos": [
+    "Com as três camadas à vista, a leitura vira uma Hipótese Clínica Estrutural Revisável. Ela pode mudar a cada sessão e começa pelo que está **preservado**."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "paragrafos": [
+    "Esse caminho leva tempo e respeita o ritmo de cada pessoa.",
+    "A pessoa constrói o caminho, e o terapeuta acompanha cada **passo**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "O que transborda hoje começou a se formar muito *antes*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}
