@@ -12,3 +12,10 @@ Nenhum estudo, dado ou estatística é citado nos slides ou na legenda. O tema �
 
 ## Imagens
 Só elementos gráficos da marca (estilo Passo a passo de teste/estilos_v3.py). Nenhuma foto.
+
+## Travas
+- teste/avaliar.py: aprovado, 0 erro e 0 aviso (sem --render).
+- Referências: nenhuma citada.
+- Regras éticas: sem pessoa real, sem promessa, sem termos proibidos.
+- Slides e vídeo olhados (quadro do meio e do fim de cada slide): sem corte; áudio presente (-18 dB).
+- marketing:brand-review: aprovado, sem pendências.

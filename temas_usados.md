@@ -27,3 +27,4 @@
 | 2026-12-24 | Avulso | Mensagem de Natal (arte do Edson) | - |
 | 2026-12-24 | Avulso | Fim de ano: Uma pergunta por trás de todas (arte do Edson) | Métricas do próprio perfil, 12/08 a 23/12/2026 |
 | 2026-12-25 | Isso contra aquilo | Perdoar ou fingir que esqueceu | Conceitos P3C (sem estudo citado) |
+| 2026-12-26 | Passo a passo | Do Excesso à Origem: como a P3C rastreia um padrão, passo a passo | Conceitos P3C (sem estudo citado) |
