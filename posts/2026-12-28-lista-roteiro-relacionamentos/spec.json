@@ -1,0 +1,59 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "lista",
+ "capas_alternativas": [
+  "Pessoas diferentes, o mesmo *final*",
+  "Por que o amor parece sempre a mesma *história*?"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "5 sinais de que você repete o mesmo *roteiro* nos relacionamentos"
+  },
+  {
+   "tipo": "item",
+   "num": "1",
+   "titulo": "Pessoas diferentes, o mesmo final",
+   "paragrafos": [
+    "Os nomes mudam e a história se parece. O começo é animado e, em algum ponto, a relação termina de um **jeito** conhecido."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "2",
+   "titulo": "A atração vai sempre para o mesmo tipo",
+   "paragrafos": [
+    "Quem desperta interesse costuma ter algo em comum, muitas vezes justo o que mais machuca depois. A escolha parece livre e, ao mesmo tempo, **familiar**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "3",
+   "titulo": "A mesma briga volta com outro assunto",
+   "paragrafos": [
+    "O motivo da discussão muda, e ela chega ao ponto de sempre. A sensação no fim também se repete, como uma cena **ensaiada**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "4",
+   "titulo": "Ceder demais para não perder",
+   "paragrafos": [
+    "Para manter a relação, você engole o que incomoda. Diz que está tudo bem e, mais tarde, o cansaço aparece de uma vez, maior do que o **motivo**."
+   ]
+  },
+  {
+   "tipo": "item",
+   "num": "5",
+   "titulo": "Ser bem tratado causa estranheza",
+   "paragrafos": [
+    "Um cuidado tranquilo pode soar sem graça ou até suspeito. Esse roteiro costuma ter história, formada quando o vínculo ensinou o que esperar do **afeto**."
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "aforismo": "Quando o roteiro se repete, vale ler de onde ele *veio*.",
+   "cta": "Agende sua primeira conversa"
+  }
+ ]
+}
