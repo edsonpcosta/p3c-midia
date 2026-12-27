@@ -5,7 +5,7 @@ Ordem: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Est
 Até 10/12 a agenda está ocupada pelos carrosséis já aprovados (soltos a pedido do Edson em 02/12).
 A partir de 11/12, a fábrica produz os novos seguindo os estilos que ainda não saíram nesta volta, e depois retoma a ordem:
 
-Próximos: … 9 Isso contra aquilo (sex 25/12, publicado) · 1 Passo a passo (sáb 26/12, agendado) · pauta de 28/12 a 02/01: 2 Lista (seg 28/12, planejado) · 3 Storytelling (ter 29/12, planejado) · 4 Opinião forte (qua 30/12, planejado) · 5 Estudo de caso (qui 31/12, planejado) · 6 Pra salvar (sex 01/01, planejado) · 7 Notícia (sáb 02/01, planejado: apostas on-line, o post de 23/12 adiado a pedido do Edson) · depois 8 Vitrine (seg 04/01; a Vitrine pendente desde 24/12 volta pela ordem), 9 Isso contra aquilo…
+Próximos: … 9 Isso contra aquilo (sex 25/12, publicado) · 1 Passo a passo (sáb 26/12, agendado) · pauta de 28/12 a 02/01: 2 Lista (seg 28/12, agendado) · 3 Storytelling (ter 29/12, planejado) · 4 Opinião forte (qua 30/12, planejado) · 5 Estudo de caso (qui 31/12, planejado) · 6 Pra salvar (sex 01/01, planejado) · 7 Notícia (sáb 02/01, planejado: apostas on-line, o post de 23/12 adiado a pedido do Edson) · depois 8 Vitrine (seg 04/01; a Vitrine pendente desde 24/12 volta pela ordem), 9 Isso contra aquilo…
 
 | Data | Estilo | Categoria | Tema | Buffer |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ Próximos: … 9 Isso contra aquilo (sex 25/12, publicado) · 1 Passo a passo (s
 | 2026-12-24 | Avulso de fim de ano (fora do rodízio) | Gerar confiança | Uma pergunta por trás de todas: por que você funciona assim? (carrossel do Edson, "PRONTOS PARA POSTAR") | publicado a pedido do Edson às 11h42: Instagram e TikTok (vídeo) pelo Buffer; Facebook e YouTube Shorts pelo Metricool às 11h48 (o Buffer recusou um segundo Short no mesmo dia) |
 | 2026-12-25 | 9 Isso contra aquilo | Atrair | Perdoar ou fingir que esqueceu | publicado nos quatro canais, 09:00 (Instagram, TikTok e YouTube Shorts pelo Buffer; Facebook pelo Metricool); pasta posts/2026-12-25-contra-perdoar-ou-fingir |
 | 2026-12-26 | 1 Passo a passo | Gerar confiança | Do Excesso à Origem: como a P3C rastreia um padrão, passo a passo | agendado nos quatro canais, 09:00 (Instagram, TikTok e YouTube Shorts pelo Buffer; Facebook pelo Metricool); pasta posts/2026-12-26-passo-do-excesso-a-origem |
-| 2026-12-28 | 2 Lista | Atrair | 5 sinais de que você repete o mesmo roteiro nos relacionamentos | planejado |
+| 2026-12-28 | 2 Lista | Atrair | 5 sinais de que você repete o mesmo roteiro nos relacionamentos | agendado nos quatro canais, 09:00 (Instagram, TikTok e YouTube Shorts pelo Buffer; Facebook pelo Metricool); pasta posts/2026-12-28-lista-roteiro-relacionamentos |
 | 2026-12-29 | 3 Storytelling | Atrair | A pessoa forte da família: quem cuida de quem cuida? | planejado |
 | 2026-12-30 | 4 Opinião forte | Convidar | Pedir ajuda antes do limite também conta | planejado |
 | 2026-12-31 | 5 Estudo de caso | Atrair | Explodir por pouco: quando a irritação é o Excesso de outra coisa (pesquisa a confirmar) | planejado |
