@@ -1,0 +1,39 @@
+{
+ "quadro": "Origem | Formato | Excesso",
+ "tipo_carrossel": "storytelling",
+ "categoria": "Atrair",
+ "tema": "A pessoa forte da família: quem cuida de quem cuida?",
+ "sem_foto": true,
+ "legenda_polar": "Origem · Formato · Excesso",
+ "assinatura": "História composta · Edson Costa",
+ "capitulos": {
+  "2": "Capítulo 1 · A criança que dava conta",
+  "3": "Capítulo 2 · O papel",
+  "4": "Capítulo 3 · Hoje",
+  "5": "Capítulo 4 · A leitura P3C",
+  "6": "Para quem se reconheceu"
+ },
+ "capas_alternativas": [
+  "Quando ser forte vira o único *papel*",
+  "A filha que dava conta de *tudo*"
+ ],
+ "slides": [
+  {"tipo": "capa", "titulo": "Quem cuida da pessoa forte da *família*?"},
+  {"tipo": "texto", "paragrafos": [
+    "Esta história começa cedo, numa casa onde os adultos andavam sobrecarregados.",
+    "Para não pesar, a criança aprendeu a resolver tudo **sozinha** e a guardar o que sentia."]},
+  {"tipo": "texto", "paragrafos": [
+    "Na adolescência, aquilo virou papel. Era ela quem acalmava as brigas, lembrava os remédios e ouvia todo mundo.",
+    "Na família, ganhou um título que parecia elogio, a **forte**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Adulta, ela segue atendendo o telefone de todos a qualquer hora. Quando alguém pergunta como ela está, a resposta pronta é sempre a mesma, “tudo bem”.",
+    "O cansaço aparece no corpo, e pedir ajuda soa como **fraqueza**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Na P3C, essa história se lê em três camadas. A Origem ensinou que o cuidado ia numa direção só. O Formato cristalizou o papel de forte.",
+    "O Excesso é a exaustão de hoje em quem cuida e não aprendeu a ser **cuidada**."]},
+  {"tipo": "texto", "paragrafos": [
+    "Ser a pessoa forte foi um jeito de atravessar a vida, e fez sentido por muito tempo.",
+    "Entender de onde esse papel veio é um começo para também receber **cuidado**."]},
+  {"tipo": "fecho", "aforismo": "Quem sempre cuida também pode ser *cuidado*.", "cta": "Agende sua primeira conversa"}
+ ]
+}

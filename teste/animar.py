@@ -31,6 +31,7 @@ ANIM = """
 html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
 #wrap{position:absolute;top:285px;left:0;width:1080px;height:1350px}
 .w{display:inline-block;opacity:0;animation:up .55s cubic-bezier(.2,.7,.2,1) forwards paused}
+.polar span.w{position:static}
 @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 .blk{opacity:0}
 @keyframes fade{from{opacity:0}to{opacity:1}}
