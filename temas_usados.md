@@ -29,3 +29,4 @@
 | 2026-12-25 | Isso contra aquilo | Perdoar ou fingir que esqueceu | Conceitos P3C (sem estudo citado) |
 | 2026-12-26 | Passo a passo | Do Excesso à Origem: como a P3C rastreia um padrão, passo a passo | Conceitos P3C (sem estudo citado) |
 | 2026-12-28 | Lista | 5 sinais de que você repete o mesmo roteiro nos relacionamentos | Conceitos P3C (sem estudo citado) |
+| 2026-12-29 | Storytelling | A pessoa forte da família: quem cuida de quem cuida? | Conceitos P3C (sem estudo citado); história composta, sem pessoa real |
