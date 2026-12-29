@@ -5,7 +5,7 @@ Ordem: 1 Passo a passo · 2 Lista · 3 Storytelling · 4 Opinião forte · 5 Est
 Até 10/12 a agenda está ocupada pelos carrosséis já aprovados (soltos a pedido do Edson em 02/12).
 A partir de 11/12, a fábrica produz os novos seguindo os estilos que ainda não saíram nesta volta, e depois retoma a ordem:
 
-Próximos: … 9 Isso contra aquilo (sex 25/12, publicado) · 1 Passo a passo (sáb 26/12, agendado) · pauta de 28/12 a 02/01: 2 Lista (seg 28/12, publicado) · 3 Storytelling (ter 29/12, agendado) · 4 Opinião forte (qua 30/12, planejado) · 5 Estudo de caso (qui 31/12, planejado) · 6 Pra salvar (sex 01/01, planejado) · 7 Notícia (sáb 02/01, planejado: apostas on-line, o post de 23/12 adiado a pedido do Edson) · depois 8 Vitrine (seg 04/01; a Vitrine pendente desde 24/12 volta pela ordem), 9 Isso contra aquilo…
+Próximos: … 9 Isso contra aquilo (sex 25/12, publicado) · 1 Passo a passo (sáb 26/12, agendado) · pauta de 28/12 a 02/01: 2 Lista (seg 28/12, publicado) · 3 Storytelling (ter 29/12, publicado) · PAUSA a pedido do Edson (29/12): mensagem de Ano Novo em 30/12 e fábrica parada até 06/01/2027, para um levantamento do trabalho e dos ajustes necessários. Na volta, o rodízio segue de 4 Opinião forte; os temas planejados de 30/12 a 02/01 ficam guardados (abaixo), e a retomada depende do que o levantamento decidir.
 
 | Data | Estilo | Categoria | Tema | Buffer |
 |---|---|---|---|---|
@@ -33,8 +33,9 @@ Próximos: … 9 Isso contra aquilo (sex 25/12, publicado) · 1 Passo a passo (s
 | 2026-12-25 | 9 Isso contra aquilo | Atrair | Perdoar ou fingir que esqueceu | publicado nos quatro canais, 09:00 (Instagram, TikTok e YouTube Shorts pelo Buffer; Facebook pelo Metricool); pasta posts/2026-12-25-contra-perdoar-ou-fingir |
 | 2026-12-26 | 1 Passo a passo | Gerar confiança | Do Excesso à Origem: como a P3C rastreia um padrão, passo a passo | agendado nos quatro canais, 09:00 (Instagram, TikTok e YouTube Shorts pelo Buffer; Facebook pelo Metricool); pasta posts/2026-12-26-passo-do-excesso-a-origem |
 | 2026-12-28 | 2 Lista | Atrair | 5 sinais de que você repete o mesmo roteiro nos relacionamentos | publicado nos quatro canais, 09:00 (Instagram, TikTok e YouTube Shorts pelo Buffer; Facebook pelo Metricool); pasta posts/2026-12-28-lista-roteiro-relacionamentos |
-| 2026-12-29 | 3 Storytelling | Atrair | A pessoa forte da família: quem cuida de quem cuida? | agendado nos quatro canais, 09:00 (Instagram e TikTok pelo Buffer; Facebook e YouTube Shorts pelo Metricool, porque o Buffer recusou o Short pelo limite diário do YouTube depois de dois Shorts publicados direto no canal em 28/12); pasta posts/2026-12-29-storytelling-pessoa-forte-da-familia |
-| 2026-12-30 | 4 Opinião forte | Convidar | Pedir ajuda antes do limite também conta | planejado |
-| 2026-12-31 | 5 Estudo de caso | Atrair | Explodir por pouco: quando a irritação é o Excesso de outra coisa (pesquisa a confirmar) | planejado |
-| 2027-01-01 | 6 Pra salvar | Atrair | Autocobrança: 6 frases que você diz a si mesmo e de onde elas vêm | planejado |
-| 2027-01-02 | 7 Notícia | Atrair | Apostas on-line e a promessa de alívio rápido (post de 23/12 adiado a pedido do Edson; pasta posts/2026-12-23-noticia-apostas-alivio-rapido; fontes a reconferir) | planejado |
+| 2026-12-29 | 3 Storytelling | Atrair | A pessoa forte da família: quem cuida de quem cuida? | publicado nos quatro canais, 09:00 (Instagram e TikTok pelo Buffer; Facebook e YouTube Shorts pelo Metricool, porque o Buffer recusou o Short pelo limite diário do YouTube depois de dois Shorts publicados direto no canal em 28/12); pasta posts/2026-12-29-storytelling-pessoa-forte-da-familia |
+| 2026-12-30 | Avulso de fim de ano (fora do rodízio) | Gerar confiança | Mensagem de Ano Novo (arte enviada pelo Edson) | agendado nos quatro canais, 09:00 (Instagram e TikTok pelo Buffer; Facebook e YouTube Shorts pelo Metricool, porque o Buffer passou a recusar publicação automática no YouTube no plano gratuito); pasta posts/2026-12-30-ano-novo-mensagem |
+| (guardado) | 4 Opinião forte | Convidar | Pedir ajuda antes do limite também conta | suspenso: pausa até 06/01 a pedido do Edson |
+| (guardado) | 5 Estudo de caso | Atrair | Explodir por pouco: quando a irritação é o Excesso de outra coisa (pesquisa a confirmar) | suspenso: pausa até 06/01 a pedido do Edson |
+| (guardado) | 6 Pra salvar | Atrair | Autocobrança: 6 frases que você diz a si mesmo e de onde elas vêm | suspenso: pausa até 06/01 a pedido do Edson |
+| (guardado) | 7 Notícia | Atrair | Apostas on-line e a promessa de alívio rápido (post de 23/12 adiado a pedido do Edson; pasta posts/2026-12-23-noticia-apostas-alivio-rapido; fontes a reconferir) | suspenso: pausa até 06/01 a pedido do Edson |
